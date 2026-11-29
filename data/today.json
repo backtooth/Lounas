@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "weekday": "Lauantai",
-  "displayDate": "28. marraskuuta 2026",
+  "date": "2026-11-29",
+  "weekday": "Sunnuntai",
+  "displayDate": "29. marraskuuta 2026",
   "generatedAt": "2026-11-28T13:11:11.930Z",
   "restaurants": [
     {
@@ -36,66 +36,9 @@
       "address": "Jönsaksentie 4",
       "hours": "ma–pe 10.15–14 · la 11–14",
       "sourceUrl": "https://www.sapusca.fi/",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Kotiruoka",
-          "title": "Paistetut lohimedaljongit (merilohta) & smetana-mätikastike",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Ylikypsää porsaankassleria luumukastikkeessa",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Kanan paistileikkeet appelsiinikastikkeessa",
-          "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Hunaja-feta-rakuunaporkkanat",
-          "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Lisuke",
-          "title": "Perunamuusi (l, g), basmatiriisi (m, g) paahdetut perunat",
-          "description": "",
-          "diet": "M · L · G",
-          "price": ""
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Tomaattinen kidneypapukeitto",
-          "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Appelsiiniriisi & suklaakeksit",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Lisuke",
-          "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ravintola on tänään suljettu.",
+      "items": []
     },
     {
       "name": "Koto Kaivoksela",
