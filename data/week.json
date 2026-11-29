@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T10:24:25.016Z",
+  "generatedAt": "2026-11-29T18:53:38.182Z",
   "days": {
     "2026-11-23": {
       "date": "2026-11-23",
       "weekday": "Maanantai",
       "displayDate": "23. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -21,45 +21,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Sesam-kanakeittoa",
-              "description": "",
-              "diet": "M · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Parempi nakkistroganoff & ranskankermaa",
-              "description": "",
-              "diet": "L · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaanista nakkistorganoffia",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Persiljaperunoita",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Maanantain makea",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -137,7 +101,7 @@
       "date": "2026-11-24",
       "weekday": "Tiistai",
       "displayDate": "24. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -153,45 +117,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Meksikolaista lihakeittoa",
-              "description": "",
-              "diet": "M · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kotimaista kanaa panang curry kastikkeessa",
-              "description": "",
-              "diet": "M · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Tofua & kasviksia panang curry kastikkeessa",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Höyrytettyä basmatiriisiä (V,G)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Cappuccinomoussea",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -276,7 +204,7 @@
       "date": "2026-11-25",
       "weekday": "Keskiviikko",
       "displayDate": "25. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -292,45 +220,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Kermaista katkarapukeittoa",
-              "description": "",
-              "diet": "L · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Lihapullia jallu-kermakastikkeessa",
-              "description": "",
-              "diet": "L · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaanipullia Jallu-kaurakermassa (vege lisuke keittiöstä)",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Voilla höystettyä perunamuusia",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Biscoff-\"juustokakkua\"",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -415,7 +307,7 @@
       "date": "2026-11-26",
       "weekday": "Torstai",
       "displayDate": "26. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -431,45 +323,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Maa-artisokkakeittoa",
-              "description": "",
-              "diet": "L · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Karaage kanaa & soijadippiä",
-              "description": "",
-              "diet": "M",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Rapeaa tofua & soija-chilidippikastike",
-              "description": "",
-              "diet": "M · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Paistettua riisiä ja kasviksia",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Suolakinuski-omenapiirakkaa",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -554,7 +410,7 @@
       "date": "2026-11-27",
       "weekday": "Perjantai",
       "displayDate": "27. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -570,45 +426,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Mausteista linssi-kasviskeittoa",
-              "description": "",
-              "diet": "G · V",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Rapeita porsaan leikkeitä (M) & bearnaisekastiketta (L,G)",
-              "description": "",
-              "diet": "",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Paneroitu vegeleike & vegaaninen majoneesi",
-              "description": "",
-              "diet": "V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Rapeita ranskalaisia",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Perjantain herkku :)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -693,7 +513,7 @@
       "date": "2026-11-28",
       "weekday": "Lauantai",
       "displayDate": "28. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -746,7 +566,7 @@
       "date": "2026-11-29",
       "weekday": "Sunnuntai",
       "displayDate": "29. marraskuuta 2026",
-      "generatedAt": "2026-11-29T10:24:25.016Z",
+      "generatedAt": "2026-11-29T18:53:38.182Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
