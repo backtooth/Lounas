@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "weekday": "Maanantai",
   "displayDate": "30. marraskuuta 2026",
-  "generatedAt": "2026-11-30T01:21:36.147Z",
+  "generatedAt": "2026-11-30T10:37:38.484Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -118,7 +118,7 @@
         },
         {
           "type": "Lounas",
-          "title": "Paahdettuja bratwursteja ja hapankaalia",
+          "title": "Paahdettuja bratwursteja",
           "description": "",
           "diet": "gluteeniton, laktoositon",
           "price": ""
