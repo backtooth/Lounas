@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "weekday": "Maanantai",
-  "displayDate": "30. marraskuuta 2026",
+  "date": "2026-12-01",
+  "weekday": "Tiistai",
+  "displayDate": "1. joulukuuta 2026",
   "generatedAt": "2026-11-30T10:37:38.484Z",
   "restaurants": [
     {
@@ -14,35 +14,35 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Tuorehernekeittoa ranskalaisittain (L, G) Krutonkeja (M)",
+          "title": "Perinteistä siskonmakkarakeittoa (M,G)",
           "description": "",
           "diet": "",
           "price": "6,90 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Kievin kanaa (VL) Sweet chili-majoneesia (M) Persilja riisiä (V, G)",
+          "title": "Kanaa ja herkkusieniä soija-valkosipulikastikkeessa (M, G) Seesamiriisiä (V, G)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Lihapyörykät tummassa paistinkastikkeessa (L,G) Voiperunaa (L,G)",
+          "title": "Savulohipastaa ja tuoretta pinaattia (L)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "Gnoccheja, vuohenjuustoa ja kirsikkatomaatteja pestokastikkeessa (VL)",
+          "title": "Tofu-nuudeliwokkia soija-seesamikastikeessa (M)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Jälkiruoka",
-          "title": "Maanantain makea",
+          "title": "Kinuski-suklaabrownie rahkaa (L)",
           "description": "",
           "diet": "",
           "price": ""
@@ -59,30 +59,37 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Tomaatti-vuohenjuustokeittoa",
+          "title": "Kukkakaali-rakuunakeittoa",
           "description": "",
-          "diet": "VL · G",
+          "diet": "L · G",
           "price": "7,10 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Bellmannin pyttipannua & suolakurkkua",
+          "title": "Korealaista kanabulgogia",
           "description": "",
-          "diet": "L · G",
+          "diet": "M · G",
           "price": "10,80 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "Vegaanista pyttipannua",
+          "title": "Korealaista bulgogia tofulla",
           "description": "",
           "diet": "G · V",
           "price": "10,80 €"
         },
         {
-          "type": "Jälkiruoka",
-          "title": "Piparkakkumoussea",
+          "type": "Lisuke",
+          "title": "Höyrytettyä basmatiriisiä (V,G)",
           "description": "",
-          "diet": "L",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Jälkiruoka",
+          "title": "Karpalo-kinuskirahkaa",
+          "description": "",
+          "diet": "L · G",
           "price": ""
         }
       ]
@@ -97,28 +104,28 @@
       "items": [
         {
           "type": "Lounas",
-          "title": "Nokilohta Blachened ja Ranchdippiä",
+          "title": "Fuudiin lihapullat pippurikerma kastikkeessa",
           "description": "",
           "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Nistipataa Vol.2",
-          "description": "Klassinen nistipata. Jauhelihaa, makaronia ja hemapa. Tuunataan rapealla pepperonilla ja Monteray Jack cheddarjuustoraasteella.",
+          "title": "Avo burgeri makkarapihvillä",
+          "description": "burgeri makkarapihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
           "diet": "laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Hot Wingssejä siipiveikkojen tapaan",
-          "description": "",
+          "title": "Aurajuusto kanapasta",
+          "description": "Broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa.",
           "diet": "laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Paahdettuja bratwursteja",
+          "title": "Parmesaani tomaatit",
           "description": "",
           "diet": "gluteeniton, laktoositon",
           "price": ""
@@ -132,9 +139,16 @@
         },
         {
           "type": "Lounas",
-          "title": "Parempaa pottumuussia",
+          "title": "Kermaperunat",
           "description": "",
           "diet": "gluteeniton, laktoositon",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Jouluinen pipari juustokakku",
+          "description": "Joulukuun kunniaksi. Tuorejuusto kakkua joulun maku maailmalla.",
+          "diet": "laktoositon",
           "price": ""
         }
       ]
@@ -149,30 +163,30 @@
       "items": [
         {
           "type": "Kotiruoka",
-          "title": "Grillattua merilohta&tartarkastike",
+          "title": "Paistettua merilohta & tilli-kermaviilikastike",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kotiruoka",
-          "title": "Talon pannupihvit & kantarellikastike",
+          "title": "Voissa paistettuja muikkuja&tilli-kermaviilikastike",
           "description": "",
           "diet": "L",
           "price": ""
         },
         {
           "type": "Kotiruoka",
-          "title": "Kermainen bbq-kanapasta&parmesan",
+          "title": "Burgundinpata-punaviinikastikkeessa",
           "description": "",
-          "diet": "L",
+          "diet": "M · L · G",
           "price": ""
         },
         {
           "type": "Kasvisruoka",
-          "title": "Kukkakaalicurrypyörykät&minttujugurtti",
+          "title": "Tex-mex-meksikolaiset kasvispihvit & chilimajoneesi",
           "description": "",
-          "diet": "M · G · Veg",
+          "diet": "L · G",
           "price": ""
         },
         {
@@ -183,17 +197,17 @@
           "price": ""
         },
         {
-          "type": "Jälkiruoka",
-          "title": "Mustikkarahka & suklakeksit",
+          "type": "Keitto",
+          "title": "Jauheliha-kaalikeitto",
           "description": "",
-          "diet": "L · G",
+          "diet": "M · G",
           "price": ""
         },
         {
-          "type": "Keitto",
-          "title": "Juustoinen savuporokeitto",
+          "type": "Jälkiruoka",
+          "title": "Mustaherukka-valkosuklaamousse",
           "description": "",
-          "diet": "L · G",
+          "diet": "VL · G",
           "price": ""
         },
         {
