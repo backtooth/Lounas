@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "weekday": "Tiistai",
   "displayDate": "1. joulukuuta 2026",
-  "generatedAt": "2026-11-30T10:37:38.484Z",
+  "generatedAt": "2026-12-01T12:16:19.911Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -111,15 +111,15 @@
         },
         {
           "type": "Lounas",
-          "title": "Avo burgeri makkarapihvillä",
-          "description": "burgeri makkarapihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
+          "title": "Fuudiin avoburgeri makkarapihvillä",
+          "description": "Avoburgeri parilalla paistetulla makkara pihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
           "diet": "laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
           "title": "Aurajuusto kanapasta",
-          "description": "Broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa.",
+          "description": "Päivän pastana broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa ja isosti parmesaania.",
           "diet": "laktoositon",
           "price": ""
         },

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T10:37:38.484Z",
+  "generatedAt": "2026-12-01T12:16:19.911Z",
   "days": {
     "2026-11-30": {
       "date": "2026-11-30",
       "weekday": "Maanantai",
       "displayDate": "30. marraskuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -223,7 +223,7 @@
       "date": "2026-12-01",
       "weekday": "Tiistai",
       "displayDate": "1. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -332,15 +332,15 @@
             },
             {
               "type": "Lounas",
-              "title": "Avo burgeri makkarapihvillä",
-              "description": "burgeri makkarapihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
+              "title": "Fuudiin avoburgeri makkarapihvillä",
+              "description": "Avoburgeri parilalla paistetulla makkara pihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
               "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Aurajuusto kanapasta",
-              "description": "Broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa.",
+              "description": "Päivän pastana broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa ja isosti parmesaania.",
               "diet": "laktoositon",
               "price": ""
             },
@@ -455,7 +455,7 @@
       "date": "2026-12-02",
       "weekday": "Keskiviikko",
       "displayDate": "2. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -557,7 +557,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Savulohta ja Tilli-smetana raita",
+              "title": "Savulohta & Tilli-smetanaraita",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -565,20 +565,20 @@
             {
               "type": "Lounas",
               "title": "Porsaan lankkufile ja \"Philly\" Cheese kastiketta ja Ananas salsaa",
-              "description": "",
+              "description": "Täyteläistä juustokastiketta sekä raikasta makean tulista ananassalsaa tasapainottamassa.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Nacho Supreme Delux \"Texas style\" Chicken Nacho pelti",
-              "description": "",
+              "title": "Chicken Nacho \"Supreme\" Pelti",
+              "description": "(Paahdettua kanaa, Pepperjack juustoa,cremefraice,punasipuli,salsaa)",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Vuohenjuusto Toast",
+              "title": "Hunajainen Vuohenjuusto Toast ja saksanpähkinää",
               "description": "",
               "diet": "vähälaktoosinen",
               "price": ""
@@ -680,7 +680,7 @@
       "date": "2026-12-03",
       "weekday": "Torstai",
       "displayDate": "3. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -926,7 +926,7 @@
       "date": "2026-12-04",
       "weekday": "Perjantai",
       "displayDate": "4. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1042,7 +1042,7 @@
             },
             {
               "type": "Lounas",
-              "title": "Pepperoni nacho pelti",
+              "title": "Jauheliha tortillavuoka",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -1172,7 +1172,7 @@
       "date": "2026-12-05",
       "weekday": "Lauantai",
       "displayDate": "5. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1289,7 +1289,7 @@
       "date": "2026-12-06",
       "weekday": "Sunnuntai",
       "displayDate": "6. joulukuuta 2026",
-      "generatedAt": "2026-11-30T10:37:38.484Z",
+      "generatedAt": "2026-12-01T12:16:19.911Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
