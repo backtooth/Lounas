@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
-  "weekday": "Keskiviikko",
-  "displayDate": "2. joulukuuta 2026",
-  "generatedAt": "2026-12-02T10:58:11.897Z",
+  "date": "2026-12-03",
+  "weekday": "Torstai",
+  "displayDate": "3. joulukuuta 2026",
+  "generatedAt": "2026-12-03T13:26:36.198Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -14,35 +14,35 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Mausteista myskikurpitsakeittoa (V,G)",
+          "title": "Kermaista kalakeittoa (L,G)",
           "description": "",
           "diet": "",
           "price": "6,90 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Mureaa naudan rintaa punaviinikastikkeessa (L, G) Valkosipuliperunaa (L, G)",
+          "title": "Perinteistä karjalanpaistia ja puolukkaa (M, G) Perunamuusia (L, G)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Maissilastuilla kuorrutettua rapeaa kanaa (M) Aiolia (M, G) Paahdettua perunaa (V, G)",
+          "title": "Vaaleaa kalaa \"tikka masala\" (L, G) Bombay perunat (V, G)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "No chickenia parmesan-aurinkokuivattu tomaatti kastikkeella (L, G)",
+          "title": "Fetajuustotäytteisiä kasvispihvejä (VL, G) Tuore tomaattisalsaa (V, G)",
           "description": "",
           "diet": "",
           "price": "11,20 €"
         },
         {
           "type": "Jälkiruoka",
-          "title": "Dylanin \"riisifrutti\", vadelmahilloa (L, G)",
+          "title": "Dylanin porkkanakakku ❤️ (L)",
           "description": "",
           "diet": "",
           "price": ""
@@ -59,35 +59,35 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Perinteistä hernekeittoa (V,G), kinkkua (M,G) ja tuoretta sipulia (V,G)",
+          "title": "Kermaista saaristolaiskalakeittoa",
           "description": "",
-          "diet": "",
+          "diet": "L · G",
           "price": "7,10 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Ahvenanmaan uunimakkaraa (L,G) ja kurkkusalaattia (V,G)",
+          "title": "Mureaa chipotle-possua & ananassalsaa",
           "description": "",
-          "diet": "",
+          "diet": "M · G",
           "price": "10,80 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "Vegaanista ahvenanmaan uunimakkaraa (vege lisuke keittiöstä)",
+          "title": "Oumphia chipotlekastikkeessa",
           "description": "",
           "diet": "G · V",
           "price": "10,80 €"
         },
         {
           "type": "Lisuke",
-          "title": "Voilla höystettyä perunamuusia",
+          "title": "Paahdettua perunaa",
           "description": "",
-          "diet": "L · G",
+          "diet": "G · V",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Pannukakkua (L), hilloa (V,G) ja kermavaahtoa (L,G) (vegaaninen, gluteeniton annos keittiöstä)",
+          "title": "Rocky road <3",
           "description": "",
           "diet": "",
           "price": ""
@@ -104,30 +104,30 @@
       "items": [
         {
           "type": "Lounas",
-          "title": "Savulohta & Tilli-smetanaraita",
+          "title": "Kananrintaa Cafe de Paris kastikkeessa",
           "description": "",
           "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Porsaan lankkufile ja \"Philly\" Cheese kastiketta ja Ananas salsaa",
-          "description": "Täyteläistä juustokastiketta sekä raikasta makean tulista ananassalsaa tasapainottamassa.",
+          "title": "Tuoretta kotimaista Kirjolohta valkoviinikastikkeessa",
+          "description": "Kylkeen tilli-voi perunat",
           "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Chicken Nacho \"Supreme\" Pelti",
-          "description": "(Paahdettua kanaa, Pepperjack juustoa,cremefraice,punasipuli,salsaa)",
-          "diet": "gluteeniton, laktoositon",
+          "title": "Cowboy Sandwich",
+          "description": "Gowboy butter mauilla täytetty toast. Jauheliha, Monterey Jack cheddarjuusto ja Bbq kastike päällä.",
+          "diet": "laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Hunajainen Vuohenjuusto Toast ja saksanpähkinää",
+          "title": "Korian palvilihan aurajuustogrilli makkaraa",
           "description": "",
-          "diet": "vähälaktoosinen",
+          "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
@@ -139,28 +139,14 @@
         },
         {
           "type": "Lounas",
-          "title": "Cajun-yrtttimaustetut perunat",
+          "title": "Riisi",
           "description": "",
           "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Talon Ceasarsalaattia",
-          "description": "",
-          "diet": "laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": ".",
-          "description": "",
-          "diet": "laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": ".",
+          "title": "Pannukakkua , kermavaahtoa ja kotihilloa",
           "description": "",
           "diet": "laktoositon",
           "price": ""
@@ -176,52 +162,66 @@
       "message": "",
       "items": [
         {
+          "type": "Lisuke",
+          "title": "Jouluinen lounas JATKUU !!!! buffet 16 € eläkeläiset vain 14 €",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
           "type": "Kotiruoka",
-          "title": "Yön yli kypsytetty karjalanpaisti & puolukkahillo",
+          "title": "Paistettua merilohta&smetana-mätikastike",
+          "description": "",
+          "diet": "L · G",
+          "price": ""
+        },
+        {
+          "type": "Kotiruoka",
+          "title": "Yön yli haudutettu joulukassleri luumukastikkeessa",
+          "description": "",
+          "diet": "L · G",
+          "price": ""
+        },
+        {
+          "type": "Kotiruoka",
+          "title": "Kanan paistileikkeet curry-kookoskastikkeessa",
           "description": "",
           "diet": "M · G",
           "price": ""
         },
         {
-          "type": "Kotiruoka",
-          "title": "Grillattua merilohta&lime-katkarapukastike",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Curry-kookos-appelsiinikanapata",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
           "type": "Kasvisruoka",
-          "title": "Vegaaninen penne bolognese härkiksellä",
+          "title": "Hunajalla ja rosmariinilla glaseeratut uunijuurekset",
           "description": "",
-          "diet": "M · Veg",
+          "diet": "L · G",
           "price": ""
         },
         {
           "type": "Lisuke",
-          "title": "Perunamuusi (l, g), basmatiriisi (m, g) keitinperunat",
+          "title": "Porkkanalaatikko, lanttulaatikko, perunalaatikko, muusi, tilliperuna, basmatiriisi",
+          "description": "",
+          "diet": "L · G",
+          "price": ""
+        },
+        {
+          "type": "Lisuke",
+          "title": "Rosolli & kermakastike, metsäsienisalaatti, sinappisilli, lasimestarinsilli, sipulisilli, ja paljon muuta...",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Keitto",
-          "title": "Ranskalainen kala-äyriäiskeitto&rouille",
+          "title": "Palvipotkahernekeitto & tuoretta sipulia ja sinappia",
           "description": "",
           "diet": "M · G",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Kuningatarkiisseli&kermavaahto",
+          "title": "Pannari, hillo & kermavaahto",
           "description": "",
-          "diet": "L · G",
+          "diet": "L",
           "price": ""
         },
         {
