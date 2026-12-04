@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T13:26:36.198Z",
+  "generatedAt": "2026-12-04T08:24:14.306Z",
   "days": {
     "2026-11-30": {
       "date": "2026-11-30",
       "weekday": "Maanantai",
       "displayDate": "30. marraskuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -223,7 +223,7 @@
       "date": "2026-12-01",
       "weekday": "Tiistai",
       "displayDate": "1. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -455,7 +455,7 @@
       "date": "2026-12-02",
       "weekday": "Keskiviikko",
       "displayDate": "2. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -701,7 +701,7 @@
       "date": "2026-12-03",
       "weekday": "Torstai",
       "displayDate": "3. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -947,7 +947,7 @@
       "date": "2026-12-04",
       "weekday": "Perjantai",
       "displayDate": "4. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1057,27 +1057,27 @@
             {
               "type": "Lounas",
               "title": "Kanan paistileikettä ja choron kastiketta",
-              "description": "",
+              "description": "Kanaa tomaattisessa bearnaise kastikkeessa.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Jauheliha tortillavuoka",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "mac and cheese",
+              "title": "Juusto gratinoitu jauheliha tortillavuoka",
               "description": "",
               "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Papu-kasvis höystö.",
+              "title": "mac and cheese",
+              "description": "Makaroonia ja juusto kastikettta mikä sen parempaa?",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Tomaattinen papukastike.",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -1193,7 +1193,7 @@
       "date": "2026-12-05",
       "weekday": "Lauantai",
       "displayDate": "5. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1310,7 +1310,7 @@
       "date": "2026-12-06",
       "weekday": "Sunnuntai",
       "displayDate": "6. joulukuuta 2026",
-      "generatedAt": "2026-12-03T13:26:36.198Z",
+      "generatedAt": "2026-12-04T08:24:14.306Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
