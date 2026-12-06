@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T00:12:52.795Z",
+  "generatedAt": "2026-12-06T13:30:15.891Z",
   "days": {
     "2026-11-30": {
       "date": "2026-11-30",
       "weekday": "Maanantai",
       "displayDate": "30. marraskuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -111,66 +111,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Kotiruoka",
-              "title": "Grillattua merilohta&tartarkastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Talon pannupihvit & kantarellikastike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kermainen bbq-kanapasta&parmesan",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Kukkakaalicurrypyörykät&minttujugurtti",
-              "description": "",
-              "diet": "M · G · Veg",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Mustikkarahka & suklakeksit",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Juustoinen savuporokeitto",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -187,7 +130,7 @@
       "date": "2026-12-01",
       "weekday": "Tiistai",
       "displayDate": "1. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -307,66 +250,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Kotiruoka",
-              "title": "Paistettua merilohta & tilli-kermaviilikastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Voissa paistettuja muikkuja&tilli-kermaviilikastike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Burgundinpata-punaviinikastikkeessa",
-              "description": "",
-              "diet": "M · L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Tex-mex-meksikolaiset kasvispihvit & chilimajoneesi",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Jauheliha-kaalikeitto",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Mustaherukka-valkosuklaamousse",
-              "description": "",
-              "diet": "VL · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -383,7 +269,7 @@
       "date": "2026-12-02",
       "weekday": "Keskiviikko",
       "displayDate": "2. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -517,66 +403,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Kotiruoka",
-              "title": "Yön yli kypsytetty karjalanpaisti & puolukkahillo",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Grillattua merilohta&lime-katkarapukastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Curry-kookos-appelsiinikanapata",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaaninen penne bolognese härkiksellä",
-              "description": "",
-              "diet": "M · Veg",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Perunamuusi (l, g), basmatiriisi (m, g) keitinperunat",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Ranskalainen kala-äyriäiskeitto&rouille",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Kuningatarkiisseli&kermavaahto",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -593,7 +422,7 @@
       "date": "2026-12-03",
       "weekday": "Torstai",
       "displayDate": "3. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -713,80 +542,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Jouluinen lounas JATKUU !!!! buffet 16 € eläkeläiset vain 14 €",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Paistettua merilohta&smetana-mätikastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Yön yli haudutettu joulukassleri luumukastikkeessa",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kanan paistileikkeet curry-kookoskastikkeessa",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Hunajalla ja rosmariinilla glaseeratut uunijuurekset",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Porkkanalaatikko, lanttulaatikko, perunalaatikko, muusi, tilliperuna, basmatiriisi",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Rosolli & kermakastike, metsäsienisalaatti, sinappisilli, lasimestarinsilli, sipulisilli, ja paljon muuta...",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Palvipotkahernekeitto & tuoretta sipulia ja sinappia",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Pannari, hillo & kermavaahto",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -803,7 +561,7 @@
       "date": "2026-12-04",
       "weekday": "Perjantai",
       "displayDate": "4. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -923,80 +681,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Kotiruoka",
-              "title": "Pekoni-bearnaiseleike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Paholaisenleike (paholaisenhillo, lämmin kastike)",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Paistettua merilohta&pikkellöitty tar-tarkastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Hapanimelälakanapata",
-              "description": "",
-              "diet": "M · L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kebablihaa&tomaattikastike&jugurtti",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Parmesankasvikset",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Valkosipulikermaperunat (l, g), uunilohkoperunat (l, g), basmatiriisi (m, g)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Kermainen lohikeitto & saaristolaisleipää",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Puolukkavispipuuro",
-              "description": "",
-              "diet": "M · L",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -1013,7 +700,7 @@
       "date": "2026-12-05",
       "weekday": "Lauantai",
       "displayDate": "5. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1047,73 +734,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Lauantai lounas klo 11:00-14:00 ( buffet 15, 50 - eläkeläiset vain 13, 50 )",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Paistetut lohimedaljongit&remouladekastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Ylikypsää porsaankasleria sinappikastikkeessa",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kanapaistileikkeet paholaisenkastikkeessa",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Halloumijuusto-punajuuripihvit & tsatsiki",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Perunamuusi (l, g), basmatiriisi (m, g) paahdetut perunat",
-              "description": "",
-              "diet": "M · L · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Pinaattikeitto&kananmunanpuolikkaat",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Sapuscan mansikka-vadelmakermakakku",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -1130,7 +753,7 @@
       "date": "2026-12-06",
       "weekday": "Sunnuntai",
       "displayDate": "6. joulukuuta 2026",
-      "generatedAt": "2026-12-05T00:12:52.795Z",
+      "generatedAt": "2026-12-06T13:30:15.891Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
