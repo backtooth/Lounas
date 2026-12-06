@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T13:30:15.891Z",
+  "generatedAt": "2026-12-06T21:30:12.748Z",
   "days": {
     "2026-11-30": {
       "date": "2026-11-30",
       "weekday": "Maanantai",
       "displayDate": "30. marraskuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -21,38 +21,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Tomaatti-vuohenjuustokeittoa",
-              "description": "",
-              "diet": "VL · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Bellmannin pyttipannua & suolakurkkua",
-              "description": "",
-              "diet": "L · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaanista pyttipannua",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Piparkakkumoussea",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -64,30 +35,30 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Nokilohta Blachened ja Ranchdippiä",
+              "title": "Butter Chickeniä ala Fuudii",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Nistipataa Vol.2",
-              "description": "Klassinen nistipata. Jauhelihaa, makaronia ja hemapa. Tuunataan rapealla pepperonilla ja Monteray Jack cheddarjuustoraasteella.",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Hot Wingssejä siipiveikkojen tapaan",
+              "title": "Nakki-Makkaraperunat ja Parmesan Aiolia",
               "description": "",
               "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Paahdettuja bratwursteja",
+              "title": "Pasta Carbonaara",
               "description": "",
-              "diet": "gluteeniton, laktoositon",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Balsamico Paahdettua Parsakaali ja Hunaja paahdettua vuohenjuustoa",
+              "description": "",
+              "diet": "gluteeniton, vähälaktoosinen",
               "price": ""
             },
             {
@@ -99,7 +70,7 @@
             },
             {
               "type": "Lounas",
-              "title": "Parempaa pottumuussia",
+              "title": "Jasmin Riisiä",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -130,7 +101,7 @@
       "date": "2026-12-01",
       "weekday": "Tiistai",
       "displayDate": "1. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -146,104 +117,18 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Kukkakaali-rakuunakeittoa",
-              "description": "",
-              "diet": "L · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Korealaista kanabulgogia",
-              "description": "",
-              "diet": "M · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Korealaista bulgogia tofulla",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Höyrytettyä basmatiriisiä (V,G)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Karpalo-kinuskirahkaa",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Fuudiin lihapullat muorin reseptillä ja pippurikerma kastikkeessa",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Fuudiin avoburgeri makkarapihvillä",
-              "description": "Avoburgeri parilalla paistetulla makkara pihvillä,briossilla, sriratza-kurkkusalaatti majoneesilla ja pepperjack juustolla.",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Aurajuusto kanapasta",
-              "description": "Päivän pastana broileri pasta kermakastikkeella josta löytyy pieni ripaus aurajuustoa ja isosti parmesaania.",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Parmesaani tomaatit",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Paahdetut tuoreet kasvikset",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Kermaperunat",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Jouluinen pipari juustokakku",
-              "description": "Joulukuun kunniaksi. Tuorejuusto kakkua joulun maku maailmalla.",
-              "diet": "laktoositon",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ei lounastarjoilua tänään.",
+          "items": []
         },
         {
           "name": "Ravintola Sapusca",
@@ -269,7 +154,7 @@
       "date": "2026-12-02",
       "weekday": "Keskiviikko",
       "displayDate": "2. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -285,118 +170,18 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Perinteistä hernekeittoa (V,G), kinkkua (M,G) ja tuoretta sipulia (V,G)",
-              "description": "",
-              "diet": "",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Ahvenanmaan uunimakkaraa (L,G) ja kurkkusalaattia (V,G)",
-              "description": "",
-              "diet": "",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaanista ahvenanmaan uunimakkaraa (vege lisuke keittiöstä)",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Voilla höystettyä perunamuusia",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Pannukakkua (L), hilloa (V,G) ja kermavaahtoa (L,G) (vegaaninen, gluteeniton annos keittiöstä)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Savulohta & Tilli-smetanaraita",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Porsaan lankkufile ja \"Philly\" Cheese kastiketta ja Ananas salsaa",
-              "description": "Täyteläistä juustokastiketta sekä raikasta makean tulista ananassalsaa tasapainottamassa.",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Chicken Nacho \"Supreme\" Pelti",
-              "description": "(Paahdettua kanaa, Pepperjack juustoa,cremefraice,punasipuli,salsaa)",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Hunajainen Vuohenjuusto Toast ja saksanpähkinää",
-              "description": "",
-              "diet": "vähälaktoosinen",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Paahdetut tuoreet kasvikset",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Cajun-yrtttimaustetut perunat",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Talon Ceasarsalaattia",
-              "description": "",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": ".",
-              "description": "",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": ".",
-              "description": "",
-              "diet": "laktoositon",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ei lounastarjoilua tänään.",
+          "items": []
         },
         {
           "name": "Ravintola Sapusca",
@@ -422,7 +207,7 @@
       "date": "2026-12-03",
       "weekday": "Torstai",
       "displayDate": "3. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -438,104 +223,18 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Kermaista saaristolaiskalakeittoa",
-              "description": "",
-              "diet": "L · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Mureaa chipotle-possua & ananassalsaa",
-              "description": "",
-              "diet": "M · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Oumphia chipotlekastikkeessa",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Paahdettua perunaa",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Rocky road <3",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Kananrintaa Cafe de Paris kastikkeessa",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Tuoretta kotimaista Kirjolohta valkoviinikastikkeessa",
-              "description": "Kylkeen tilli-voi perunat",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Cowboy Sandwich",
-              "description": "Gowboy butter mauilla täytetty toast. Jauheliha, Monterey Jack cheddarjuusto ja Bbq kastike päällä.",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Korian palvilihan aurajuustogrilli makkaraa",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Paahdetut tuoreet kasvikset",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Riisi",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Pannukakkua , kermavaahtoa ja kotihilloa",
-              "description": "",
-              "diet": "laktoositon",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ei lounastarjoilua tänään.",
+          "items": []
         },
         {
           "name": "Ravintola Sapusca",
@@ -561,7 +260,7 @@
       "date": "2026-12-04",
       "weekday": "Perjantai",
       "displayDate": "4. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -577,104 +276,18 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Ranskalaista sipulikeittoa",
-              "description": "",
-              "diet": "G · V",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kana cordon bleuta (VL) Valkosipulimajoneesia (M, G)",
-              "description": "",
-              "diet": "",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Rapeaa tofuleikettä & vegaanista mangochilimajoneesia",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Rapeita ranskalaisia",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Perjantain herkku :)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Porsaan leikettä ja valkosipuli dibbiä",
-              "description": "Fuudiin leikkeet ja valkosipuli dippiä.",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Kanan paistileikettä ja choron kastiketta",
-              "description": "Kanaa tomaattisessa bearnaise kastikkeessa.",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Juusto gratinoitu jauheliha tortillavuoka",
-              "description": "",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "mac and cheese",
-              "description": "Makaroonia ja juusto kastikettta mikä sen parempaa?",
-              "diet": "laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Tomaattinen papukastike.",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Paahdetut tuoreet kasvikset",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Kinuski pehmis",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ei lounastarjoilua tänään.",
+          "items": []
         },
         {
           "name": "Ravintola Sapusca",
@@ -700,7 +313,7 @@
       "date": "2026-12-05",
       "weekday": "Lauantai",
       "displayDate": "5. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -753,7 +366,7 @@
       "date": "2026-12-06",
       "weekday": "Sunnuntai",
       "displayDate": "6. joulukuuta 2026",
-      "generatedAt": "2026-12-06T13:30:15.891Z",
+      "generatedAt": "2026-12-06T21:30:12.748Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
