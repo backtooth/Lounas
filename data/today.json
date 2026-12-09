@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "weekday": "Keskiviikko",
   "displayDate": "9. joulukuuta 2026",
-  "generatedAt": "2026-12-08T14:26:53.381Z",
+  "generatedAt": "2026-12-09T12:47:14.337Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -176,10 +176,10 @@
           "price": ""
         },
         {
-          "type": "Kotiruoka",
-          "title": "Itse tehdyt halloumijuusto-zucchinipihvit & limejugurtti",
+          "type": "Kasvisruoka",
+          "title": "Tuorejuustotäytteiset pinaatti-kasvispihvit & limejogurtti",
           "description": "",
-          "diet": "L · K",
+          "diet": "L · G",
           "price": ""
         },
         {
@@ -201,6 +201,13 @@
           "title": "Lämmin omena-kaurapaistos&vaniljavaahto",
           "description": "",
           "diet": "L · G",
+          "price": ""
+        },
+        {
+          "type": "Lisuke",
+          "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+          "description": "",
+          "diet": "",
           "price": ""
         }
       ]

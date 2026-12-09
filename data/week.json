@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T14:26:53.381Z",
+  "generatedAt": "2026-12-09T12:47:14.337Z",
   "days": {
     "2026-12-07": {
       "date": "2026-12-07",
       "weekday": "Maanantai",
       "displayDate": "7. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -259,7 +259,7 @@
       "date": "2026-12-08",
       "weekday": "Tiistai",
       "displayDate": "8. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -485,7 +485,7 @@
       "date": "2026-12-09",
       "weekday": "Keskiviikko",
       "displayDate": "9. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -659,10 +659,10 @@
               "price": ""
             },
             {
-              "type": "Kotiruoka",
-              "title": "Itse tehdyt halloumijuusto-zucchinipihvit & limejugurtti",
+              "type": "Kasvisruoka",
+              "title": "Tuorejuustotäytteiset pinaatti-kasvispihvit & limejogurtti",
               "description": "",
-              "diet": "L · K",
+              "diet": "L · G",
               "price": ""
             },
             {
@@ -684,6 +684,13 @@
               "title": "Lämmin omena-kaurapaistos&vaniljavaahto",
               "description": "",
               "diet": "L · G",
+              "price": ""
+            },
+            {
+              "type": "Lisuke",
+              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "description": "",
+              "diet": "",
               "price": ""
             }
           ]
@@ -746,7 +753,7 @@
       "date": "2026-12-10",
       "weekday": "Torstai",
       "displayDate": "10. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -856,21 +863,21 @@
             {
               "type": "Lounas",
               "title": "Savulohta ja Holladaisekastiketta",
-              "description": "",
+              "description": "Täydellisen mehevää savulohta, jonka päälle valutetaan syntisen täyteläistä hollandaisekastiketta.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Kanan rintaa ja Cajun kastiketta",
-              "description": "",
+              "description": "Mehukasta broileria Louisiana-henkisellä potkulla, hyvin kypsyneistä tuoreista tomaateista valmistettu mausteinen kermakastike.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Jauheliha burrito vuoka",
-              "description": "",
+              "description": "Rehellistä texmex-mättöä parhaimmillaan! Mehevää jauhelihaa, tortillaa, juustoa ja kunnolla makua suoraan uunista",
               "diet": "laktoositon",
               "price": ""
             },
@@ -960,6 +967,13 @@
               "description": "",
               "diet": "L",
               "price": ""
+            },
+            {
+              "type": "Lisuke",
+              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "description": "",
+              "diet": "",
+              "price": ""
             }
           ]
         },
@@ -1014,7 +1028,7 @@
       "date": "2026-12-11",
       "weekday": "Perjantai",
       "displayDate": "11. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1196,7 +1210,7 @@
             },
             {
               "type": "Kotiruoka",
-              "title": "Kana-sweet sour -pata",
+              "title": "Meksikonkanaa talon salsakastikkeessa",
               "description": "",
               "diet": "L · G",
               "price": ""
@@ -1227,6 +1241,13 @@
               "title": "Mandariiniriisi",
               "description": "",
               "diet": "L · G",
+              "price": ""
+            },
+            {
+              "type": "Lisuke",
+              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "description": "",
+              "diet": "",
               "price": ""
             }
           ]
@@ -1282,7 +1303,7 @@
       "date": "2026-12-12",
       "weekday": "Lauantai",
       "displayDate": "12. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1374,6 +1395,13 @@
               "description": "",
               "diet": "L · G",
               "price": ""
+            },
+            {
+              "type": "Lisuke",
+              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "description": "",
+              "diet": "",
+              "price": ""
             }
           ]
         },
@@ -1392,7 +1420,7 @@
       "date": "2026-12-13",
       "weekday": "Sunnuntai",
       "displayDate": "13. joulukuuta 2026",
-      "generatedAt": "2026-12-08T14:26:53.381Z",
+      "generatedAt": "2026-12-09T12:47:14.337Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
