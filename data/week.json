@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T12:47:14.337Z",
+  "generatedAt": "2026-12-10T18:58:12.060Z",
   "days": {
     "2026-12-07": {
       "date": "2026-12-07",
       "weekday": "Maanantai",
       "displayDate": "7. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -259,7 +259,7 @@
       "date": "2026-12-08",
       "weekday": "Tiistai",
       "displayDate": "8. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -485,7 +485,7 @@
       "date": "2026-12-09",
       "weekday": "Keskiviikko",
       "displayDate": "9. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -753,7 +753,7 @@
       "date": "2026-12-10",
       "weekday": "Torstai",
       "displayDate": "10. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1028,7 +1028,7 @@
       "date": "2026-12-11",
       "weekday": "Perjantai",
       "displayDate": "11. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1138,21 +1138,21 @@
             {
               "type": "Lounas",
               "title": "Porsaan leikkeet ja Ranchdippi",
-              "description": "",
+              "description": "Klassiset ja rapeat leikkeet Fuudiin takuulla",
               "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Kanakyros, pitaleipää ja talon tsatsikia",
-              "description": "",
-              "diet": "gluteeniton, laktoositon",
+              "description": "Kreikkalainen kebab. Paahdettua vuolu kananrintaa, tomaattisoossia, pitaleipää ja erikseen päälle talon Tsatsikia.",
+              "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Paahdettua Korian palvilihan Aurajuustomakkaraa",
-              "description": "",
+              "description": "Kokin mielestä paras Aurajuustomakkara, mitä löytyy.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
@@ -1165,7 +1165,7 @@
             },
             {
               "type": "Lounas",
-              "title": "Paahdetut tuoreet kasvikset",
+              "title": "Paahdetut tuoreet kasvikset ja jasminriisiä",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -1303,7 +1303,7 @@
       "date": "2026-12-12",
       "weekday": "Lauantai",
       "displayDate": "12. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1420,7 +1420,7 @@
       "date": "2026-12-13",
       "weekday": "Sunnuntai",
       "displayDate": "13. joulukuuta 2026",
-      "generatedAt": "2026-12-09T12:47:14.337Z",
+      "generatedAt": "2026-12-10T18:58:12.060Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
