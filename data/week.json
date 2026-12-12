@@ -1,56 +1,20 @@
 {
-  "generatedAt": "2026-12-11T09:44:12.315Z",
+  "generatedAt": "2026-12-12T02:53:44.279Z",
   "days": {
     "2026-12-07": {
       "date": "2026-12-07",
       "weekday": "Maanantai",
       "displayDate": "7. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Fetajuustolla maustettua tomaattikeittoa (L, G)",
-              "description": "",
-              "diet": "",
-              "price": "6,90 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Bratwurstia kermaisella hapankaalilla (M, G) Voiperunaa (L, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Marry me kanaa (L, G) Höyrytettyä timjamiriisiä (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Falafel pyöryköitä (V, G) Tahini-jogurttia (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Maanantain makea",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Lunch Hub",
@@ -259,52 +223,16 @@
       "date": "2026-12-08",
       "weekday": "Tiistai",
       "displayDate": "8. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Juureskeittoa Koskenlaskija-juustolla (L, G)",
-              "description": "",
-              "diet": "",
-              "price": "6,90 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Rapeaa kalaa (M) Tillikermaviiliä (L, G) Muusia ruskistetulla voilla (L, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Perinteistä jauhelihakastiketta (L) Höyrytettyä perunaa (V, G) Suolakurkkua ja etikkapunajuuria (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Punajuuri-tofukiusaus kaurakermalla (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Hedelmäsalaattia (V, G) Vaniljavaahtoa (L, G)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Lunch Hub",
@@ -485,52 +413,16 @@
       "date": "2026-12-09",
       "weekday": "Keskiviikko",
       "displayDate": "9. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Perinteistä jauhelihakeittoa naudanlihasta (M, G)",
-              "description": "",
-              "diet": "",
-              "price": "6,90 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Dijonilla maustettua lihapataa (L, G) Paahdettua perunaa (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Intialaista voikanaa \"butter chicken\" (L, G) Raita kastiketta (L, G) Basmatiriisiä (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Palak paneer leipäjuustolla (L,G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Omena-kaneli crumblea ja vaniljavaahtoa (L)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Lunch Hub",
@@ -753,59 +645,16 @@
       "date": "2026-12-10",
       "weekday": "Torstai",
       "displayDate": "10. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Dylanin joululounas 🎅",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Runsaan salaattipöydän lisäksi: Rosollia ja kermaa, sienisalaattia, sillejä ja katkarapuja skagen",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Joulukinkkua (M, G) Sinappia (M, G) Kinkun kastiketta (L, G) Seitania (V,G) Höyrytettyä perunaa ja herneitä (V,G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Perinteiset laatikot; Porkkanalaatikkoa, lanttulaatikkoa ja perunalaatikkoa (pyydettäessä vegaanista bataattilaatikkoa)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Lounas",
-              "title": "Saaristolaisleipää ja vaahdotettua ruskistettua voita",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Puolukka-kinuskirahkaa (L,G) Piparkakkuja (L) Glögiä (V,G)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Lunch Hub",
@@ -1028,52 +877,16 @@
       "date": "2026-12-11",
       "weekday": "Perjantai",
       "displayDate": "11. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Kookos-linssikeittoa (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "6,90 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kanaburgereita ❤️ Hampurilaissämpylöitä (M) Rapea kanapihvi (M) Cheddarjuustoa (L, G) Dylanin majoneesia (M, G) Suolakurkkua ja tuoreita kasviksia (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Possun niskaa savuisessa BBQ kastikkeessa (M, G) Ranskalaisia (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "No chickenia ja kasviksia BBQ-kastikkeessa (V, G)",
-              "description": "",
-              "diet": "",
-              "price": "11,20 €"
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Perjantai herkku",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Lunch Hub",
@@ -1310,7 +1123,7 @@
       "date": "2026-12-12",
       "weekday": "Lauantai",
       "displayDate": "12. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1427,7 +1240,7 @@
       "date": "2026-12-13",
       "weekday": "Sunnuntai",
       "displayDate": "13. joulukuuta 2026",
-      "generatedAt": "2026-12-11T09:44:12.315Z",
+      "generatedAt": "2026-12-12T02:53:44.279Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
