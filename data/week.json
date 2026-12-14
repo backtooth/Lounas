@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T23:09:48.952Z",
+  "generatedAt": "2026-12-14T09:25:20.939Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -109,7 +109,7 @@
               "type": "Lounas",
               "title": "Paahdettua kirjolohta BBQ",
               "description": "BBQ-kastikkeella glaseerattua uunilohta.",
-              "diet": "gluteeniton",
+              "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
@@ -227,9 +227,45 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Keittiömestarin lihapyörykät, basilika -tomaattikastike L,",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Butter chicken ja basmatiriisi,G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Kasvislasagne L",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Parsakaali-aurajuustokeitto L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pieni makea & kahvi / tee",
+              "description": "",
+              "diet": "",
+              "price": ""
+            }
+          ]
         }
       ]
     },
@@ -237,7 +273,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -452,9 +488,45 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Sveitsinleike L",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Juustoinen uunimakkara L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Kasvistäytteiset paprikat L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Myskikurpitsakeitto L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pieni makea & kahvi / tee",
+              "description": "",
+              "diet": "",
+              "price": ""
+            }
+          ]
         }
       ]
     },
@@ -462,7 +534,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -559,9 +631,52 @@
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "closed",
-          "message": "Ei lounastarjoilua tänään.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Kermamarinoitua porsaanfilettä",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Paahdettua lohta",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Rekkamiehen Pelti Lihapiirakkaa cheddarjuustolla",
+              "description": "",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Muussia",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Paahdetut tuoreet kasvikset",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Jasmin Riisiä",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            }
+          ]
         },
         {
           "name": "Ravintola Sapusca",
@@ -641,9 +756,52 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Jouluinen alkuruokapöytä",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Smetanalohta L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Ylikypsää häränpaistia ja gögikastiketta M G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Bataatti vuoka, lanttulaatikko ja lämminrosolli",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Mestäsienikeitto L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pieni makea & kahvi / tee",
+              "description": "",
+              "diet": "",
+              "price": ""
+            }
+          ]
         }
       ]
     },
@@ -651,7 +809,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -748,9 +906,59 @@
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "closed",
-          "message": "Ei lounastarjoilua tänään.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Fuudiin PIKKUJOULUT",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "BBQ kananrintaa.",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Lihapiirakkaa kurkkusalaatti majoneesilla",
+              "description": "",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Höyrynakkia",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Fritattua jalopenoa",
+              "description": "",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Ranskalaiset ja aurajuusto dippiä",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pannukakkua , kermavaahtoa ja kotihilloa",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            }
+          ]
         },
         {
           "name": "Ravintola Sapusca",
@@ -823,9 +1031,45 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Sipulitäytteiset pannupihvit, herkkusienikastike L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Broilerin paistileikkeet, bbq-kastike M,G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pinaatti-ricotta ravioleja ja tomaattikastike L",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Hernekeitto L,G saatavana myös kasvishernekeitto V, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pannukakku, hillo & kermavaahto L, kahvi / tee",
+              "description": "",
+              "diet": "",
+              "price": ""
+            }
+          ]
         }
       ]
     },
@@ -833,7 +1077,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -930,9 +1174,59 @@
           "address": "Ansatie 5",
           "hours": "9.45–13.00",
           "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-          "status": "closed",
-          "message": "Ei lounastarjoilua tänään.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Porsaan Grilli pihvi ja American sour dippi",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "\"Supreme De lux \"Kana nacho pelti",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pippurihärkä ruukku",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Ranskalaiset",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Jasmin Riisiä",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Paahdetut tuoreet kasvikset",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Mango jougurtti pehmis",
+              "description": "",
+              "diet": "gluteeniton, laktoositon",
+              "price": ""
+            }
+          ]
         },
         {
           "name": "Ravintola Sapusca",
@@ -1012,9 +1306,45 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-          "items": []
+          "status": "ok",
+          "message": "",
+          "items": [
+            {
+              "type": "Lounas",
+              "title": "Porsaan lehtipihvi ja haudutettua sipulia L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Naudanlihakebab, valkosipulikastike L, G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Porkkanohukaiset ja puolukkaa L",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Katkarapukeitto L ,G",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pieni makea & kahvi / tee",
+              "description": "",
+              "diet": "",
+              "price": ""
+            }
+          ]
         }
       ]
     },
@@ -1022,7 +1352,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1083,7 +1413,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-13T23:09:48.952Z",
+      "generatedAt": "2026-12-14T09:25:20.939Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",

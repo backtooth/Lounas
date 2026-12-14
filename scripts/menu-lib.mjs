@@ -187,7 +187,9 @@ export function parseKotoHtml(html, restaurant, dateKey) {
   const month = localDate.getUTCMonth() + 1;
   const dateLabel = `${dayOfMonth}.${month}.`;
   const paragraphPattern = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
-  const datePattern = new RegExp(`^${abbreviation}\\s+0?${dayOfMonth}\\.0?${month}\\.`);
+  // Päiväotsikoissa käytetään sekä muotoa "MA 14.12" että "MA 14.12.".
+  // Rajaus estää kuukauden 1 täsmäämisen vahingossa kuukauteen 12.
+  const datePattern = new RegExp(`^${abbreviation}\\s+0?${dayOfMonth}\\.0?${month}\\.?(?=\\s|$)`, "i");
   const headings = [...html.matchAll(paragraphPattern)].filter((match) => datePattern.test(stripTags(match[1])));
 
   if (!headings.length) {

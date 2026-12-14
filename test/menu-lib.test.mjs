@@ -68,3 +68,22 @@ test("Koto-parseri valitsee päivän sekä päivämäärän eikä vanhaa listaa"
     "Paneroituja broilerinleikkeitä L",
   ]);
 });
+
+test("Koto hyväksyy päiväotsikon ilman loppupistettä ja näyttää vain oikean päivän", () => {
+  for (const heading of ["MA 14.12", "MA 14.12.", "ma 14.12 &nbsp; &nbsp;"]) {
+    const html = `
+      <p>MA 7.12</p><ul><li>Vanha lista</li></ul>
+      <p class="font_8">${heading}</p>
+      <ul><li><p>Keitti&ouml;mestarin lihapy&ouml;ryk&auml;t</p></li><li>Butter chicken ja basmatiriisi</li></ul>
+      <p>TI 15.12</p><ul><li>Tiistain lista</li></ul>`;
+    const result = parseKotoHtml(html, restaurant, "2026-12-14");
+    assert.equal(result.status, "ok");
+    assert.deepEqual(result.items.map((item) => item.title), ["Keittiömestarin lihapyörykät", "Butter chicken ja basmatiriisi"]);
+  }
+});
+
+test("Koto ei hyväksy osittaista kuukautta eikä väärää päivää", () => {
+  const html = `<p>MA 14.12</p><ul><li>Joulukuun lista</li></ul>`;
+  assert.throws(() => parseKotoHtml(html, restaurant, "2030-01-14"), /listaa ei löytynyt/);
+  assert.throws(() => parseKotoHtml(html, restaurant, "2026-12-15"), /listaa ei löytynyt/);
+});

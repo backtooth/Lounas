@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "weekday": "Maanantai",
   "displayDate": "14. joulukuuta 2026",
-  "generatedAt": "2026-12-13T23:09:48.952Z",
+  "generatedAt": "2026-12-14T09:25:20.939Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -106,7 +106,7 @@
           "type": "Lounas",
           "title": "Paahdettua kirjolohta BBQ",
           "description": "BBQ-kastikkeella glaseerattua uunilohta.",
-          "diet": "gluteeniton",
+          "diet": "gluteeniton, laktoositon",
           "price": ""
         },
         {
@@ -224,9 +224,45 @@
       "address": "Vetokuja 4",
       "hours": "10.30–14.00",
       "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-      "status": "error",
-      "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
-      "items": []
+      "status": "ok",
+      "message": "",
+      "items": [
+        {
+          "type": "Lounas",
+          "title": "Keittiömestarin lihapyörykät, basilika -tomaattikastike L,",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Butter chicken ja basmatiriisi,G",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Kasvislasagne L",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Parsakaali-aurajuustokeitto L, G",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Pieni makea & kahvi / tee",
+          "description": "",
+          "diet": "",
+          "price": ""
+        }
+      ]
     }
   ]
 }
