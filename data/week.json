@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T09:25:20.939Z",
+  "generatedAt": "2026-12-15T08:00:48.194Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -273,7 +273,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -306,7 +306,7 @@
             },
             {
               "type": "Kasvisruoka",
-              "title": "Vege makaronilaatikkoa soijarouheella (L, G)",
+              "title": "Vege makaronilaatikkoa soijarouheella (L)",
               "description": "",
               "diet": "",
               "price": "11,20 €"
@@ -534,7 +534,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -809,7 +809,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1077,7 +1077,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1352,7 +1352,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1413,7 +1413,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-14T09:25:20.939Z",
+      "generatedAt": "2026-12-15T08:00:48.194Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
