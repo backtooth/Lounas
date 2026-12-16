@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T03:44:38.561Z",
+  "generatedAt": "2026-12-16T14:55:15.733Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -273,7 +273,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -534,7 +534,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -809,7 +809,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -918,15 +918,15 @@
             },
             {
               "type": "Lounas",
-              "title": "BBQ kananrintaa.",
-              "description": "",
+              "title": "Broilerin paistileikettä BBQ-kastikkeessa.",
+              "description": "Paistileikettä ja savuisen makeaa BBQ kastiketta.",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Lihapiirakkaa kurkkusalaatti majoneesilla",
-              "description": "",
+              "description": "Höyrytettyä lihapiirakka. Tähän kaveriksi aurajuusto majoneesia tai kurkkumajoneesia. Valitse mielesi mukaan.",
               "diet": "laktoositon",
               "price": ""
             },
@@ -939,14 +939,21 @@
             },
             {
               "type": "Lounas",
-              "title": "Fritattua jalopenoa",
-              "description": "",
+              "title": "Fritattua kreikkalaista vihreää pepperonia.",
+              "description": "Taikinassa pyöritettyjä ja öljyssä fritattuja pepperooneja.",
               "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
               "title": "Ranskalaiset ja aurajuusto dippiä",
+              "description": "\"kouru ranskalaisia\" ja kaverina aura tai kurkkusalaatti majoneesia.",
+              "diet": "laktoositon",
+              "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Paahdetut tuoreet kasvikset",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -955,12 +962,12 @@
               "type": "Lounas",
               "title": "Pannukakkua , kermavaahtoa ja kotihilloa",
               "description": "",
-              "diet": "gluteeniton, laktoositon",
+              "diet": "laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Pöydässä myös kylmää olutta. Lisäksi JBL:stä soi teemaan sopivaa pikkujoulu musiikkia.",
+              "title": "Pöydässä myös kylmää olutta. Lisäksi JBL kaiuttimesta soi teemaan sopivaa pikkujoulu musiikkia.",
               "description": "",
               "diet": "",
               "price": ""
@@ -1084,7 +1091,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1228,7 +1235,7 @@
             },
             {
               "type": "Lounas",
-              "title": "Mango jougurtti pehmis",
+              "title": "Mango-vanilija pehmis",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
@@ -1359,7 +1366,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1420,7 +1427,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-16T03:44:38.561Z",
+      "generatedAt": "2026-12-16T14:55:15.733Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
