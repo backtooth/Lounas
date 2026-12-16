@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T08:00:48.194Z",
+  "generatedAt": "2026-12-16T03:44:38.561Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -273,7 +273,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -299,7 +299,7 @@
             },
             {
               "type": "Kotiruoka",
-              "title": "Pasta Carbonaraa (L) Parmesania (VL, G)",
+              "title": "Pasta Carbonaraa Parmesanilla (L)",
               "description": "",
               "diet": "",
               "price": "11,20 €"
@@ -534,7 +534,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -636,21 +636,21 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Kermamarinoitua porsaanfilettä",
+              "title": "Kermamarinoitua porsaanfilettä ja Dijonsinappikastiketta",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Paahdettua lohta",
+              "title": "Paahdettua lohta, valkoviini-purjomuhennosta",
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
             },
             {
               "type": "Lounas",
-              "title": "Rekkamiehen Pelti Lihapiirakkaa cheddarjuustolla",
+              "title": "Rekkamiehen Pelti Lihapiirakkaa ja sulatejuustoa",
               "description": "",
               "diet": "laktoositon",
               "price": ""
@@ -809,7 +809,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -957,6 +957,13 @@
               "description": "",
               "diet": "gluteeniton, laktoositon",
               "price": ""
+            },
+            {
+              "type": "Lounas",
+              "title": "Pöydässä myös kylmää olutta. Lisäksi JBL:stä soi teemaan sopivaa pikkujoulu musiikkia.",
+              "description": "",
+              "diet": "",
+              "price": ""
             }
           ]
         },
@@ -1077,7 +1084,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1352,7 +1359,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1413,7 +1420,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-15T08:00:48.194Z",
+      "generatedAt": "2026-12-16T03:44:38.561Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
