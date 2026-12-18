@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "weekday": "Perjantai",
   "displayDate": "18. joulukuuta 2026",
-  "generatedAt": "2026-12-18T12:45:42.029Z",
+  "generatedAt": "2026-12-18T17:54:28.204Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -224,45 +224,9 @@
       "address": "Vetokuja 4",
       "hours": "10.30–14.00",
       "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Lounas",
-          "title": "Porsaan lehtipihvi ja haudutettua sipulia L, G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Naudanlihakebab, valkosipulikastike L, G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Porkkanohukaiset ja puolukkaa L",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Katkarapukeitto L ,G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Pieni makea & kahvi / tee",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "error",
+      "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+      "items": []
     }
   ]
 }
