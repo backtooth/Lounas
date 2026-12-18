@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T16:35:31.740Z",
+  "generatedAt": "2026-12-18T12:45:42.029Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -158,13 +158,6 @@
           "message": "",
           "items": [
             {
-              "type": "Lisuke",
-              "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Kotiruoka",
               "title": "Grillattua merilohta & smetana-mätikastike",
               "description": "",
@@ -273,7 +266,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -426,13 +419,6 @@
           "message": "",
           "items": [
             {
-              "type": "Lisuke",
-              "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Kotiruoka",
               "title": "Paistettua merilohta&sitruunainen rapukastike",
               "description": "",
@@ -534,7 +520,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -687,13 +673,6 @@
           "message": "",
           "items": [
             {
-              "type": "Lisuke",
-              "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Kotiruoka",
               "title": "Grillattua merilohta&tilli-kermaviilikastike",
               "description": "",
@@ -809,7 +788,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -983,13 +962,6 @@
           "message": "",
           "items": [
             {
-              "type": "Lisuke",
-              "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Kotiruoka",
               "title": "Paistettua merilohta & smetana-mätikastike",
               "description": "",
@@ -1091,7 +1063,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1251,13 +1223,6 @@
           "message": "",
           "items": [
             {
-              "type": "Lisuke",
-              "title": "Hyvää joulua toivoo Ravintola Sapuscan väki. Avataan 28.12.2026 normaalisti.",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Kotiruoka",
               "title": "Porsaanleike & siirappivoissa paistetut sipulit",
               "description": "",
@@ -1366,7 +1331,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1427,7 +1392,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-17T16:35:31.740Z",
+      "generatedAt": "2026-12-18T12:45:42.029Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",

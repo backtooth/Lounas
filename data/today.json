@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "weekday": "Perjantai",
   "displayDate": "18. joulukuuta 2026",
-  "generatedAt": "2026-12-17T16:35:31.740Z",
+  "generatedAt": "2026-12-18T12:45:42.029Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -161,13 +161,6 @@
       "status": "ok",
       "message": "",
       "items": [
-        {
-          "type": "Lisuke",
-          "title": "Hyvää joulua toivoo Ravintola Sapuscan väki. Avataan 28.12.2026 normaalisti.",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
         {
           "type": "Kotiruoka",
           "title": "Porsaanleike & siirappivoissa paistetut sipulit",
