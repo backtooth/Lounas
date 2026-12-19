@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "weekday": "Perjantai",
-  "displayDate": "18. joulukuuta 2026",
+  "date": "2026-12-19",
+  "weekday": "Lauantai",
+  "displayDate": "19. joulukuuta 2026",
   "generatedAt": "2026-12-18T17:54:28.204Z",
   "restaurants": [
     {
@@ -9,149 +9,27 @@
       "address": "Vanha Nurmijärventie 21, Rak. 3",
       "hours": "10.30–13.30",
       "sourceUrl": "https://www.dylan.fi/vaisala",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Keitto",
-          "title": "Tuorejuustolla maustettua mustajuuri&maa-artisokka keittoa (L, G)",
-          "description": "",
-          "diet": "",
-          "price": "6,90 €"
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Tortilla lasagnea naudanlihasta (L) Ranskankermaa (L,G)",
-          "description": "",
-          "diet": "",
-          "price": "11,20 €"
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Keittiön vaihtuva yllätysruoka",
-          "description": "",
-          "diet": "",
-          "price": "11,20 €"
-        },
-        {
-          "type": "Lisuke",
-          "title": "Rapeita kouruperunoita ja lime aiolia (M, G)",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Täyteläistä myskikurpitsarisottoa, parmesan kreemi (L, G)",
-          "description": "",
-          "diet": "",
-          "price": "11,20 €"
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Perjantai herkku",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ravintola on tänään suljettu.",
+      "items": []
     },
     {
       "name": "Lunch Hub",
       "address": "Vanha Nurmijärventie 21, Rak. 4",
       "hours": "10.30–13.30",
       "sourceUrl": "https://www.lunchhub.fi/",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Keitto",
-          "title": "Yrttinen kasvissosekeitto",
-          "description": "",
-          "diet": "L · G · K",
-          "price": "7,10 €"
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Burgeribuffa! (kokolihapihvejä, paneroitua kanaa, kasvispihvejä ja kastikkeita)",
-          "description": "",
-          "diet": "",
-          "price": "10,80 €"
-        },
-        {
-          "type": "Lisuke",
-          "title": "Rapeita ranskalaisia",
-          "description": "",
-          "diet": "G · V",
-          "price": ""
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Perjantain herkku :)",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ravintola on tänään suljettu.",
+      "items": []
     },
     {
       "name": "Fuudii",
       "address": "Ansatie 5",
       "hours": "9.45–13.00",
       "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Lounas",
-          "title": "Porsaan Grilli pihvi ja American sour dippi",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "\"Supreme De lux \"Kana nacho pelti",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Pippurihärkä ruukku",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Ranskalaiset",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Jasmin Riisiä",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Paahdetut tuoreet kasvikset",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Suklaa-vanilija pehmis",
-          "description": "",
-          "diet": "gluteeniton, laktoositon",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ei lounastarjoilua tänään.",
+      "items": []
     },
     {
       "name": "Ravintola Sapusca",
@@ -162,59 +40,10 @@
       "message": "",
       "items": [
         {
-          "type": "Kotiruoka",
-          "title": "Porsaanleike & siirappivoissa paistetut sipulit",
-          "description": "",
-          "diet": "L",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Pekoni-bearnaiseleike",
-          "description": "",
-          "diet": "L",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Grillattua merilohta&remouladekastike",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Currykanakebab & paahdetut perunat",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Parmesankasvikset",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
           "type": "Lisuke",
-          "title": "Valkosipulikermaperunat (l, g), uunilohkoperunat (l, g), basmatiriisi (m, g)",
+          "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
           "description": "",
           "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Keitto",
-          "title": "Kermainen lohikeitto & saaristolaisleipää",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Appelsiiniriisi",
-          "description": "",
-          "diet": "L · G",
           "price": ""
         }
       ]
@@ -224,8 +53,8 @@
       "address": "Vetokuja 4",
       "hours": "10.30–14.00",
       "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-      "status": "error",
-      "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+      "status": "closed",
+      "message": "Ei lounastarjoilua tänään.",
       "items": []
     }
   ]
