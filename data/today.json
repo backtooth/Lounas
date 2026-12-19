@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "weekday": "Lauantai",
-  "displayDate": "19. joulukuuta 2026",
+  "date": "2026-12-20",
+  "weekday": "Sunnuntai",
+  "displayDate": "20. joulukuuta 2026",
   "generatedAt": "2026-12-19T13:14:45.863Z",
   "restaurants": [
     {
@@ -36,24 +36,9 @@
       "address": "Jönsaksentie 4",
       "hours": "ma–pe 10.15–14 · la 11–14",
       "sourceUrl": "https://www.sapusca.fi/",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Lisuke",
-          "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lisuke",
-          "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ravintola on tänään suljettu.",
+      "items": []
     },
     {
       "name": "Koto Kaivoksela",
