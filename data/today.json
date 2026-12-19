@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "weekday": "Lauantai",
   "displayDate": "19. joulukuuta 2026",
-  "generatedAt": "2026-12-18T17:54:28.204Z",
+  "generatedAt": "2026-12-19T13:14:45.863Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -39,6 +39,13 @@
       "status": "ok",
       "message": "",
       "items": [
+        {
+          "type": "Lisuke",
+          "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
         {
           "type": "Lisuke",
           "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",

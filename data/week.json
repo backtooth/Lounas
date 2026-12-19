@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T17:54:28.204Z",
+  "generatedAt": "2026-12-19T13:14:45.863Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -158,57 +158,8 @@
           "message": "",
           "items": [
             {
-              "type": "Kotiruoka",
-              "title": "Grillattua merilohta & smetana-mätikastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Sapuscan pannupihvit & herkkusieni-pekonikastike ja chili-tomaattikastike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kermainen kinkkukiusaus",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Halloumijuusto-punajuuripihvit & tsatsiki",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
               "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Tex mex kanakeitto & nacho",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Omena-kanelirahka & suklaakeksit",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
               "description": "",
               "diet": "",
               "price": ""
@@ -230,7 +181,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -383,50 +334,8 @@
           "message": "",
           "items": [
             {
-              "type": "Kotiruoka",
-              "title": "Paistettua merilohta&sitruunainen rapukastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Sesamkanaleike&sweet-chilikastike",
-              "description": "",
-              "diet": "M",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Kukkakaali-currypyörykät & tsatsiki&humus",
-              "description": "",
-              "diet": "M · G · Veg",
-              "price": ""
-            },
-            {
               "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) minttubasmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Perinteinen jauhelihakeitto",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Lämmin omena-kaurapaistos&vaniljavaahto",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
               "description": "",
               "diet": "",
               "price": ""
@@ -448,7 +357,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -601,57 +510,8 @@
           "message": "",
           "items": [
             {
-              "type": "Kotiruoka",
-              "title": "Grillattua merilohta&tilli-kermaviilikastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Voissa paistettuja muikkuja&tilli-kermaviilikastike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Herkulliset siirappivoissa haudutetut kaalikääryleet & puolukkahillo",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Italialaista vegaanista kasvispastaa",
-              "description": "",
-              "diet": "M · Veg",
-              "price": ""
-            },
-            {
               "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Mausteinen tomaattikeitto & juustoraaste",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Mansikka-raparperikiisseli&kermavaahto",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
               "description": "",
               "diet": "",
               "price": ""
@@ -673,7 +533,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -847,50 +707,8 @@
           "message": "",
           "items": [
             {
-              "type": "Kotiruoka",
-              "title": "Paistettua merilohta & smetana-mätikastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Häränlihamureke&kanttarellikastike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Kasvistäytteiset uunipaprikat ja minttujogurtti",
-              "description": "",
-              "diet": "L · G · K",
-              "price": ""
-            },
-            {
               "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) minttubasmatiriisi",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Savukinkkuhernekeitto & sipulikuutio & sinappia",
-              "description": "",
-              "diet": "M · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Pannari, hillo & kermavaahto",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
               "description": "",
               "diet": "",
               "price": ""
@@ -912,7 +730,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1072,59 +890,10 @@
           "message": "",
           "items": [
             {
-              "type": "Kotiruoka",
-              "title": "Porsaanleike & siirappivoissa paistetut sipulit",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Pekoni-bearnaiseleike",
-              "description": "",
-              "diet": "L",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Grillattua merilohta&remouladekastike",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Currykanakebab & paahdetut perunat",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Parmesankasvikset",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
               "type": "Lisuke",
-              "title": "Valkosipulikermaperunat (l, g), uunilohkoperunat (l, g), basmatiriisi (m, g)",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
               "description": "",
               "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Keitto",
-              "title": "Kermainen lohikeitto & saaristolaisleipää",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Appelsiiniriisi",
-              "description": "",
-              "diet": "L · G",
               "price": ""
             }
           ]
@@ -1144,7 +913,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -1183,6 +952,13 @@
           "items": [
             {
               "type": "Lisuke",
+              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
+            {
+              "type": "Lisuke",
               "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
               "description": "",
               "diet": "",
@@ -1205,7 +981,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-18T17:54:28.204Z",
+      "generatedAt": "2026-12-19T13:14:45.863Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
