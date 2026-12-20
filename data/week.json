@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T13:14:45.863Z",
+  "generatedAt": "2026-12-20T08:45:42.486Z",
   "days": {
     "2026-12-14": {
       "date": "2026-12-14",
       "weekday": "Maanantai",
       "displayDate": "14. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -154,17 +154,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -181,7 +173,7 @@
       "date": "2026-12-15",
       "weekday": "Tiistai",
       "displayDate": "15. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -330,17 +322,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -357,7 +341,7 @@
       "date": "2026-12-16",
       "weekday": "Keskiviikko",
       "displayDate": "16. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -506,17 +490,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -533,7 +509,7 @@
       "date": "2026-12-17",
       "weekday": "Torstai",
       "displayDate": "17. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -703,17 +679,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -730,7 +698,7 @@
       "date": "2026-12-18",
       "weekday": "Perjantai",
       "displayDate": "18. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -886,17 +854,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -913,7 +873,7 @@
       "date": "2026-12-19",
       "weekday": "Lauantai",
       "displayDate": "19. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -947,24 +907,9 @@
           "address": "Jönsaksentie 4",
           "hours": "ma–pe 10.15–14 · la 11–14",
           "sourceUrl": "https://www.sapusca.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lisuke",
-              "title": "Olemme avoinna normaalisti 21.–23. joulukuuta. Tervetuloa",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Hyvää joulua ja uutta vuotta (seuraavan kerran lauantailounas 23.01.2027)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Koto Kaivoksela",
@@ -981,7 +926,7 @@
       "date": "2026-12-20",
       "weekday": "Sunnuntai",
       "displayDate": "20. joulukuuta 2026",
-      "generatedAt": "2026-12-19T13:14:45.863Z",
+      "generatedAt": "2026-12-20T08:45:42.486Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
