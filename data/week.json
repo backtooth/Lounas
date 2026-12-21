@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T02:05:02.874Z",
+  "generatedAt": "2026-12-21T08:54:33.201Z",
   "days": {
     "2026-12-21": {
       "date": "2026-12-21",
       "weekday": "Maanantai",
       "displayDate": "21. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -88,7 +88,7 @@
           "items": [
             {
               "type": "Kotiruoka",
-              "title": "Talon pannupihvit&pippurikastike",
+              "title": "Talon pannupihvit&kanttarellikastike",
               "description": "",
               "diet": "L",
               "price": ""
@@ -188,7 +188,7 @@
       "date": "2026-12-22",
       "weekday": "Tiistai",
       "displayDate": "22. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -350,7 +350,7 @@
       "date": "2026-12-23",
       "weekday": "Keskiviikko",
       "displayDate": "23. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -388,6 +388,13 @@
               "title": "Rapeaa kanaa & srirachamajoneesia",
               "description": "",
               "diet": "M · G",
+              "price": "10,80 €"
+            },
+            {
+              "type": "Kasvisruoka",
+              "title": "Friteerattua tofua & vegaanista chili-majoneesia",
+              "description": "",
+              "diet": "G · V",
               "price": "10,80 €"
             },
             {
@@ -526,7 +533,7 @@
       "date": "2026-12-24",
       "weekday": "Torstai",
       "displayDate": "24. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -595,7 +602,7 @@
       "date": "2026-12-25",
       "weekday": "Perjantai",
       "displayDate": "25. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -656,7 +663,7 @@
       "date": "2026-12-26",
       "weekday": "Lauantai",
       "displayDate": "26. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -717,7 +724,7 @@
       "date": "2026-12-27",
       "weekday": "Sunnuntai",
       "displayDate": "27. joulukuuta 2026",
-      "generatedAt": "2026-12-21T02:05:02.874Z",
+      "generatedAt": "2026-12-21T08:54:33.201Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
