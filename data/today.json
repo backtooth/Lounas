@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "weekday": "Tiistai",
-  "displayDate": "22. joulukuuta 2026",
+  "date": "2026-12-23",
+  "weekday": "Keskiviikko",
+  "displayDate": "23. joulukuuta 2026",
   "generatedAt": "2026-12-21T08:54:33.201Z",
   "restaurants": [
     {
@@ -23,37 +23,44 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Currylinssikeittoa",
+          "title": "Miedon tulista porkkanakeittoa",
           "description": "",
           "diet": "G · V",
           "price": "7,10 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Lihapullia jallu-kermakastikkeessa",
+          "title": "Rapeaa kalaa & remouladea",
           "description": "",
-          "diet": "L · G",
+          "diet": "",
+          "price": "10,80 €"
+        },
+        {
+          "type": "Kotiruoka",
+          "title": "Rapeaa kanaa & srirachamajoneesia",
+          "description": "",
+          "diet": "M · G",
           "price": "10,80 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "Vegaanipullia Jallu-kaurakermassa (vege lisuke keittiöstä)",
+          "title": "Friteerattua tofua & vegaanista chili-majoneesia",
           "description": "",
           "diet": "G · V",
           "price": "10,80 €"
         },
         {
           "type": "Lisuke",
-          "title": "Voilla höystettyä perunamuusia",
+          "title": "Rapeita ranskalaisia",
           "description": "",
-          "diet": "L · G",
+          "diet": "G · V",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Suolakinuskirahkaa",
+          "title": "Hubin jälkkärikimara",
           "description": "",
-          "diet": "L · G",
+          "diet": "",
           "price": ""
         }
       ]
@@ -85,23 +92,23 @@
       "items": [
         {
           "type": "Kotiruoka",
-          "title": "Grillattua merilohta&tartarkastike",
+          "title": "Grillattua lohta&smetana-kevätsipulikastike",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kotiruoka",
-          "title": "Ylikypsä kasslerpaisti & jouluinen luumukastike",
+          "title": "Mummon lihapullat kermakastikkeessa & puolukkahillo",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kasvisruoka",
-          "title": "Kukkakaalicurrypyörykät&minttujugurtti",
+          "title": "Tex-mex-meksikolaiset kasvispihvit & chilimajoneesi",
           "description": "",
-          "diet": "M · G · Veg",
+          "diet": "L · G",
           "price": ""
         },
         {
@@ -113,14 +120,14 @@
         },
         {
           "type": "Keitto",
-          "title": "Juustoinen savuporokeitto",
+          "title": "Koskenlaskijan siskonmakkarakeitto & suolakurkku",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Pähkinäinen suklaamousse",
+          "title": "Mansikka-raparperikiisseli&kermavaahto",
           "description": "",
           "diet": "L · G",
           "price": ""
@@ -144,14 +151,28 @@
       "items": [
         {
           "type": "Lounas",
-          "title": "Burgerbuffet",
+          "title": "Leivitettyä chilikananpoikaa L tsatsiki L,G",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Paahdettua lohta ja katkarapukastike L, G",
+          "title": "Koton lasagne L",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Mausteinen linssi-papupata M,G,Veg",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Kesäkurpitsakeitto L,G",
           "description": "",
           "diet": "",
           "price": ""
