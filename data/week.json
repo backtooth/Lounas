@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T08:39:26.869Z",
+  "generatedAt": "2026-12-26T15:17:46.000Z",
   "days": {
     "2026-12-21": {
       "date": "2026-12-21",
       "weekday": "Maanantai",
       "displayDate": "21. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -21,45 +21,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Savupaprika-tomaattikeitto",
-              "description": "",
-              "diet": "L · G",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Kotimaista kanaa osterikastikkeessa",
-              "description": "",
-              "diet": "M · G · SK",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Hoisin tofua & kasviksia",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Höyrytettyä basmatiriisiä (V,G)",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Maanantain makea",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -152,7 +116,7 @@
       "date": "2026-12-22",
       "weekday": "Tiistai",
       "displayDate": "22. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -168,45 +132,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Currylinssikeittoa",
-              "description": "",
-              "diet": "G · V",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Lihapullia jallu-kermakastikkeessa",
-              "description": "",
-              "diet": "L · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Vegaanipullia Jallu-kaurakermassa (vege lisuke keittiöstä)",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Voilla höystettyä perunamuusia",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Suolakinuskirahkaa",
-              "description": "",
-              "diet": "L · G",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -299,7 +227,7 @@
       "date": "2026-12-23",
       "weekday": "Keskiviikko",
       "displayDate": "23. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -315,52 +243,9 @@
           "address": "Vanha Nurmijärventie 21, Rak. 4",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Keitto",
-              "title": "Miedon tulista porkkanakeittoa",
-              "description": "",
-              "diet": "G · V",
-              "price": "7,10 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Rapeaa kalaa & remouladea",
-              "description": "",
-              "diet": "",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kotiruoka",
-              "title": "Rapeaa kanaa & srirachamajoneesia",
-              "description": "",
-              "diet": "M · G",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Kasvisruoka",
-              "title": "Friteerattua tofua & vegaanista chili-majoneesia",
-              "description": "",
-              "diet": "G · V",
-              "price": "10,80 €"
-            },
-            {
-              "type": "Lisuke",
-              "title": "Rapeita ranskalaisia",
-              "description": "",
-              "diet": "G · V",
-              "price": ""
-            },
-            {
-              "type": "Jälkiruoka",
-              "title": "Hubin jälkkärikimara",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
+          "items": []
         },
         {
           "name": "Fuudii",
@@ -453,7 +338,7 @@
       "date": "2026-12-24",
       "weekday": "Torstai",
       "displayDate": "24. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -470,7 +355,7 @@
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
           "status": "closed",
-          "message": "Hyvää Joulua!!!",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -522,7 +407,7 @@
       "date": "2026-12-25",
       "weekday": "Perjantai",
       "displayDate": "25. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -539,7 +424,7 @@
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.lunchhub.fi/",
           "status": "closed",
-          "message": "Ei lounasta tänään",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -583,7 +468,7 @@
       "date": "2026-12-26",
       "weekday": "Lauantai",
       "displayDate": "26. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -644,7 +529,7 @@
       "date": "2026-12-27",
       "weekday": "Sunnuntai",
       "displayDate": "27. joulukuuta 2026",
-      "generatedAt": "2026-12-26T08:39:26.869Z",
+      "generatedAt": "2026-12-26T15:17:46.000Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
