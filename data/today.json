@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "weekday": "Perjantai",
-  "displayDate": "25. joulukuuta 2026",
+  "date": "2026-12-26",
+  "weekday": "Lauantai",
+  "displayDate": "26. joulukuuta 2026",
   "generatedAt": "2026-12-21T08:54:33.201Z",
   "restaurants": [
     {
@@ -19,7 +19,7 @@
       "hours": "10.30–13.30",
       "sourceUrl": "https://www.lunchhub.fi/",
       "status": "closed",
-      "message": "Ei lounasta tänään",
+      "message": "Ravintola on tänään suljettu.",
       "items": []
     },
     {
@@ -27,12 +27,21 @@
       "address": "Ansatie 5",
       "hours": "9.45–13.00",
       "sourceUrl": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
+      "status": "closed",
+      "message": "Ei lounastarjoilua tänään.",
+      "items": []
+    },
+    {
+      "name": "Ravintola Sapusca",
+      "address": "Jönsaksentie 4",
+      "hours": "ma–pe 10.15–14 · la 11–14",
+      "sourceUrl": "https://www.sapusca.fi/",
       "status": "ok",
       "message": "",
       "items": [
         {
-          "type": "Lounas",
-          "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+          "type": "Lisuke",
+          "title": "Tarjoilemme taas lauantailounasta 23.1.2027 normaalisti.",
           "description": "",
           "diet": "",
           "price": ""
@@ -40,21 +49,12 @@
       ]
     },
     {
-      "name": "Ravintola Sapusca",
-      "address": "Jönsaksentie 4",
-      "hours": "ma–pe 10.15–14 · la 11–14",
-      "sourceUrl": "https://www.sapusca.fi/",
-      "status": "closed",
-      "message": "Ei lounasta tänään",
-      "items": []
-    },
-    {
       "name": "Koto Kaivoksela",
       "address": "Vetokuja 4",
       "hours": "10.30–14.00",
       "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-      "status": "error",
-      "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+      "status": "closed",
+      "message": "Ei lounastarjoilua tänään.",
       "items": []
     }
   ]
