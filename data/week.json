@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T09:27:54.179Z",
+  "generatedAt": "2026-12-27T21:02:45.156Z",
   "days": {
     "2026-12-21": {
       "date": "2026-12-21",
       "weekday": "Maanantai",
       "displayDate": "21. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -35,7 +35,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+              "title": "Avaamme to 7.1",
               "description": "",
               "diet": "",
               "price": ""
@@ -66,7 +66,7 @@
       "date": "2026-12-22",
       "weekday": "Tiistai",
       "displayDate": "22. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -96,7 +96,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+              "title": "Avaamme to 7.1",
               "description": "",
               "diet": "",
               "price": ""
@@ -127,7 +127,7 @@
       "date": "2026-12-23",
       "weekday": "Keskiviikko",
       "displayDate": "23. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -157,7 +157,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+              "title": "Avaamme to 7.1",
               "description": "",
               "diet": "",
               "price": ""
@@ -188,7 +188,7 @@
       "date": "2026-12-24",
       "weekday": "Torstai",
       "displayDate": "24. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -218,7 +218,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+              "title": "Avaamme to 7.1",
               "description": "",
               "diet": "",
               "price": ""
@@ -249,7 +249,7 @@
       "date": "2026-12-25",
       "weekday": "Perjantai",
       "displayDate": "25. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -279,7 +279,7 @@
           "items": [
             {
               "type": "Lounas",
-              "title": "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1",
+              "title": "Avaamme to 7.1",
               "description": "",
               "diet": "",
               "price": ""
@@ -310,7 +310,7 @@
       "date": "2026-12-26",
       "weekday": "Lauantai",
       "displayDate": "26. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -363,7 +363,7 @@
       "date": "2026-12-27",
       "weekday": "Sunnuntai",
       "displayDate": "27. joulukuuta 2026",
-      "generatedAt": "2026-12-27T09:27:54.179Z",
+      "generatedAt": "2026-12-27T21:02:45.156Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
