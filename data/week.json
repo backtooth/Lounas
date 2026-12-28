@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T01:06:02.069Z",
+  "generatedAt": "2026-12-28T08:06:46.577Z",
   "days": {
     "2026-12-28": {
       "date": "2026-12-28",
       "weekday": "Maanantai",
       "displayDate": "28. joulukuuta 2026",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -109,9 +109,9 @@
             },
             {
               "type": "Lisuke",
-              "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
+              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
               "description": "",
-              "diet": "M · G",
+              "diet": "",
               "price": ""
             },
             {
@@ -126,13 +126,6 @@
               "title": "Persikkarahka",
               "description": "",
               "diet": "L · G",
-              "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
               "price": ""
             }
           ]
@@ -188,7 +181,7 @@
       "date": "2026-12-29",
       "weekday": "Tiistai",
       "displayDate": "29. joulukuuta 2026",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -264,7 +257,7 @@
           "items": [
             {
               "type": "Kotiruoka",
-              "title": "Talon häränjauhelihapihvit & kantarellikastike",
+              "title": "Häränjauhelihapihvit & kantarellikastike",
               "description": "",
               "diet": "L",
               "price": ""
@@ -310,13 +303,6 @@
               "description": "",
               "diet": "VL · G",
               "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
             }
           ]
         },
@@ -350,7 +336,7 @@
       "date": "2026-12-30",
       "weekday": "Keskiviikko",
       "displayDate": "30. joulukuuta 2026",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -472,13 +458,6 @@
               "description": "",
               "diet": "L",
               "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
             }
           ]
         },
@@ -533,7 +512,7 @@
       "date": "2026-12-31",
       "weekday": "Torstai",
       "displayDate": "31. joulukuuta 2026",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -648,13 +627,6 @@
               "description": "",
               "diet": "L",
               "price": ""
-            },
-            {
-              "type": "Lisuke",
-              "title": "Talon tuoreet leivät, kotikalja, maito, sekamehu ym ..",
-              "description": "",
-              "diet": "",
-              "price": ""
             }
           ]
         },
@@ -709,7 +681,7 @@
       "date": "2027-01-01",
       "weekday": "Perjantai",
       "displayDate": "1. tammikuuta 2027",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -778,7 +750,7 @@
       "date": "2027-01-02",
       "weekday": "Lauantai",
       "displayDate": "2. tammikuuta 2027",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -839,7 +811,7 @@
       "date": "2027-01-03",
       "weekday": "Sunnuntai",
       "displayDate": "3. tammikuuta 2027",
-      "generatedAt": "2026-12-28T01:06:02.069Z",
+      "generatedAt": "2026-12-28T08:06:46.577Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
