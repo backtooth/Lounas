@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "weekday": "Tiistai",
-  "displayDate": "29. joulukuuta 2026",
+  "date": "2026-12-30",
+  "weekday": "Keskiviikko",
+  "displayDate": "30. joulukuuta 2026",
   "generatedAt": "2026-12-28T08:06:46.577Z",
   "restaurants": [
     {
@@ -23,30 +23,37 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Intialaista kasvissosekeittoa",
+          "title": "Perinteistä hernekeittoa (V,G), kinkkua (M,G) ja tuoretta sipulia (V,G)",
           "description": "",
-          "diet": "G · V",
+          "diet": "",
           "price": "7,10 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Herkullinen pasta bolognese (L) & parmesaania (LG) (glut. keittiöstä)",
+          "title": "Intialaista voikanaa \"Butter Chicken\"",
           "description": "",
-          "diet": "",
+          "diet": "L · G",
           "price": "10,80 €"
         },
         {
           "type": "Kasvisruoka",
-          "title": "Pesto-gnocchivuokaa",
+          "title": "Intialaista pinaatti-kikhernecurrya",
           "description": "",
           "diet": "G · V",
           "price": "10,80 €"
         },
         {
-          "type": "Jälkiruoka",
-          "title": "Mansikka-limerahkaa",
+          "type": "Lisuke",
+          "title": "Höyrytettyä basmatiriisiä (V,G)",
           "description": "",
-          "diet": "L · G",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Jälkiruoka",
+          "title": "Pannukakkua (L), hilloa (V,G) ja kermavaahtoa (L,G) (Veg, glut -annos keittiöstä)",
+          "description": "",
+          "diet": "",
           "price": ""
         }
       ]
@@ -78,51 +85,44 @@
       "items": [
         {
           "type": "Kotiruoka",
-          "title": "Häränjauhelihapihvit & kantarellikastike",
+          "title": "Corn flakesleivitetty kanaleike&srirachamajoneesi",
           "description": "",
           "diet": "L",
           "price": ""
         },
         {
           "type": "Kotiruoka",
-          "title": "BBQ-kananpaistileikkeet & paahdetut perunat",
+          "title": "Paistettua merilohta&sitruunainen rapukastike",
           "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Ruis paneroitu puna-ahventa & remoulade",
-          "description": "",
-          "diet": "L",
+          "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kasvisruoka",
-          "title": "Kreikkalaiset falafelpyörykät&hummus&tsatsiki",
+          "title": "Punajuuri-vuohenjuustokiusaus",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Lisuke",
-          "title": "Perunamuusi (L, G), keitetyt perunat (M, G), paahdetut perunat, minttubasmatiriisi",
+          "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
           "description": "",
           "diet": "M · G",
           "price": ""
         },
         {
           "type": "Keitto",
-          "title": "Borchkeitto&smetana",
+          "title": "Häränjauhelihakaalikeitto & puolukkahillo",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Mustaherukka-valkosuklaamousse",
+          "title": "Marjapiirakka & vaniljakastike",
           "description": "",
-          "diet": "VL · G",
+          "diet": "L",
           "price": ""
         }
       ]
@@ -137,14 +137,35 @@
       "items": [
         {
           "type": "Lounas",
-          "title": "Porsaan leike L ranskalaiset M,G paprikamajoneesi M,G",
+          "title": "Cajunpaahdettua lohta L, G",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Intialainen Butter Chicken L,G",
+          "title": "Makkarastroganoff L, G",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Kasvis-nuudeliwokki M",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Juuressosekeitto L, G",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
+        {
+          "type": "Lounas",
+          "title": "Päivän jälkiruoka",
           "description": "",
           "diet": "",
           "price": ""
