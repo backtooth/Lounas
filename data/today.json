@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "weekday": "Keskiviikko",
-  "displayDate": "30. joulukuuta 2026",
+  "date": "2026-12-31",
+  "weekday": "Torstai",
+  "displayDate": "31. joulukuuta 2026",
   "generatedAt": "2026-12-28T08:06:46.577Z",
   "restaurants": [
     {
@@ -23,35 +23,28 @@
       "items": [
         {
           "type": "Keitto",
-          "title": "Perinteistä hernekeittoa (V,G), kinkkua (M,G) ja tuoretta sipulia (V,G)",
+          "title": "Tex-mex-jauhelihakeittoa",
           "description": "",
-          "diet": "",
+          "diet": "M · G",
           "price": "7,10 €"
         },
         {
           "type": "Kotiruoka",
-          "title": "Intialaista voikanaa \"Butter Chicken\"",
-          "description": "",
-          "diet": "L · G",
-          "price": "10,80 €"
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Intialaista pinaatti-kikhernecurrya",
-          "description": "",
-          "diet": "G · V",
-          "price": "10,80 €"
-        },
-        {
-          "type": "Lisuke",
-          "title": "Höyrytettyä basmatiriisiä (V,G)",
+          "title": "Hot dog buffa! Höyrytettyjä nakkeja (M,G) vegenakkeja (V,G) sämpylöitä (M), rapeaa sipulia (M), kurkkusalaattia (M,G) ja kastikkeita <3",
           "description": "",
           "diet": "",
-          "price": ""
+          "price": "10,80 €"
+        },
+        {
+          "type": "Kotiruoka",
+          "title": "Voissa paistetut rukiiset muikut (L) & valkosipuli aiolia (M, G)",
+          "description": "",
+          "diet": "",
+          "price": "10,80 €"
         },
         {
           "type": "Jälkiruoka",
-          "title": "Pannukakkua (L), hilloa (V,G) ja kermavaahtoa (L,G) (Veg, glut -annos keittiöstä)",
+          "title": "Riemukas Donitsikimara",
           "description": "",
           "diet": "",
           "price": ""
@@ -85,23 +78,23 @@
       "items": [
         {
           "type": "Kotiruoka",
-          "title": "Corn flakesleivitetty kanaleike&srirachamajoneesi",
+          "title": "Grillattua merilohta& hollandaisekastike",
           "description": "",
-          "diet": "L",
+          "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kotiruoka",
-          "title": "Paistettua merilohta&sitruunainen rapukastike",
+          "title": "Grillinakit & ruskeakastike ja muusi & perunasalaatti",
           "description": "",
           "diet": "L · G",
           "price": ""
         },
         {
           "type": "Kasvisruoka",
-          "title": "Punajuuri-vuohenjuustokiusaus",
+          "title": "Vöner-Zuckini-munakoiso-paprikapaistos paholaisten kastieklla",
           "description": "",
-          "diet": "L · G",
+          "diet": "L · G · Veg",
           "price": ""
         },
         {
@@ -113,14 +106,14 @@
         },
         {
           "type": "Keitto",
-          "title": "Häränjauhelihakaalikeitto & puolukkahillo",
+          "title": "Savukinkkuhernekeitto & sipulikuutio & sinappia",
           "description": "",
-          "diet": "L · G",
+          "diet": "M · G",
           "price": ""
         },
         {
           "type": "Jälkiruoka",
-          "title": "Marjapiirakka & vaniljakastike",
+          "title": "Pannari, hillo & kermavaahto",
           "description": "",
           "diet": "L",
           "price": ""
@@ -137,28 +130,28 @@
       "items": [
         {
           "type": "Lounas",
-          "title": "Cajunpaahdettua lohta L, G",
+          "title": "Pulled Pork L ranskalaisia M,G",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Makkarastroganoff L, G",
+          "title": "Fish & chips KOTO:n tapaan",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Kasvis-nuudeliwokki M",
+          "title": "Kasvispihvit M,G",
           "description": "",
           "diet": "",
           "price": ""
         },
         {
           "type": "Lounas",
-          "title": "Juuressosekeitto L, G",
+          "title": "Hernekeitto M,G",
           "description": "",
           "diet": "",
           "price": ""
