@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T08:06:46.577Z",
+  "generatedAt": "2026-12-31T14:55:01.951Z",
   "days": {
     "2026-12-28": {
       "date": "2026-12-28",
       "weekday": "Maanantai",
       "displayDate": "28. joulukuuta 2026",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -181,7 +181,7 @@
       "date": "2026-12-29",
       "weekday": "Tiistai",
       "displayDate": "29. joulukuuta 2026",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -336,7 +336,7 @@
       "date": "2026-12-30",
       "weekday": "Keskiviikko",
       "displayDate": "30. joulukuuta 2026",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -512,7 +512,7 @@
       "date": "2026-12-31",
       "weekday": "Torstai",
       "displayDate": "31. joulukuuta 2026",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -586,6 +586,13 @@
           "status": "ok",
           "message": "",
           "items": [
+            {
+              "type": "Lisuke",
+              "title": "Tänään suljemme 13.30",
+              "description": "",
+              "diet": "",
+              "price": ""
+            },
             {
               "type": "Kotiruoka",
               "title": "Grillattua merilohta& hollandaisekastike",
@@ -681,7 +688,7 @@
       "date": "2027-01-01",
       "weekday": "Perjantai",
       "displayDate": "1. tammikuuta 2027",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -750,7 +757,7 @@
       "date": "2027-01-02",
       "weekday": "Lauantai",
       "displayDate": "2. tammikuuta 2027",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -811,7 +818,7 @@
       "date": "2027-01-03",
       "weekday": "Sunnuntai",
       "displayDate": "3. tammikuuta 2027",
-      "generatedAt": "2026-12-28T08:06:46.577Z",
+      "generatedAt": "2026-12-31T14:55:01.951Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",

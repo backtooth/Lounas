@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "weekday": "Torstai",
   "displayDate": "31. joulukuuta 2026",
-  "generatedAt": "2026-12-28T08:06:46.577Z",
+  "generatedAt": "2026-12-31T14:55:01.951Z",
   "restaurants": [
     {
       "name": "Dylan Vaisala",
@@ -76,6 +76,13 @@
       "status": "ok",
       "message": "",
       "items": [
+        {
+          "type": "Lisuke",
+          "title": "Tänään suljemme 13.30",
+          "description": "",
+          "diet": "",
+          "price": ""
+        },
         {
           "type": "Kotiruoka",
           "title": "Grillattua merilohta& hollandaisekastike",
