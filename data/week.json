@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T14:55:01.951Z",
+  "generatedAt": "2027-01-01T17:47:01.894Z",
   "days": {
     "2026-12-28": {
       "date": "2026-12-28",
       "weekday": "Maanantai",
       "displayDate": "28. joulukuuta 2026",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -135,45 +135,9 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Keittiömestarin lihapyörykät ja kermakastike L",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Smetanaista uuniahventa L, G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Punajuuri-falafel L, G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Pinaattikeitto L,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Päivän jälkiruoka",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "error",
+          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "items": []
         }
       ]
     },
@@ -181,7 +145,7 @@
       "date": "2026-12-29",
       "weekday": "Tiistai",
       "displayDate": "29. joulukuuta 2026",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -311,24 +275,9 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Porsaan leike L ranskalaiset M,G paprikamajoneesi M,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Intialainen Butter Chicken L,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "error",
+          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "items": []
         }
       ]
     },
@@ -336,7 +285,7 @@
       "date": "2026-12-30",
       "weekday": "Keskiviikko",
       "displayDate": "30. joulukuuta 2026",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -466,45 +415,9 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Cajunpaahdettua lohta L, G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Makkarastroganoff L, G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Kasvis-nuudeliwokki M",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Juuressosekeitto L, G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Päivän jälkiruoka",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "error",
+          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "items": []
         }
       ]
     },
@@ -512,7 +425,7 @@
       "date": "2026-12-31",
       "weekday": "Torstai",
       "displayDate": "31. joulukuuta 2026",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -642,45 +555,9 @@
           "address": "Vetokuja 4",
           "hours": "10.30–14.00",
           "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-          "status": "ok",
-          "message": "",
-          "items": [
-            {
-              "type": "Lounas",
-              "title": "Pulled Pork L ranskalaisia M,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Fish & chips KOTO:n tapaan",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Kasvispihvit M,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Hernekeitto M,G",
-              "description": "",
-              "diet": "",
-              "price": ""
-            },
-            {
-              "type": "Lounas",
-              "title": "Päivän jälkiruoka",
-              "description": "",
-              "diet": "",
-              "price": ""
-            }
-          ]
+          "status": "error",
+          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "items": []
         }
       ]
     },
@@ -688,7 +565,7 @@
       "date": "2027-01-01",
       "weekday": "Perjantai",
       "displayDate": "1. tammikuuta 2027",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -757,7 +634,7 @@
       "date": "2027-01-02",
       "weekday": "Lauantai",
       "displayDate": "2. tammikuuta 2027",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
@@ -818,7 +695,7 @@
       "date": "2027-01-03",
       "weekday": "Sunnuntai",
       "displayDate": "3. tammikuuta 2027",
-      "generatedAt": "2026-12-31T14:55:01.951Z",
+      "generatedAt": "2027-01-01T17:47:01.894Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
