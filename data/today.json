@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "weekday": "Torstai",
-  "displayDate": "31. joulukuuta 2026",
+  "date": "2027-01-01",
+  "weekday": "Perjantai",
+  "displayDate": "1. tammikuuta 2027",
   "generatedAt": "2026-12-31T14:55:01.951Z",
   "restaurants": [
     {
@@ -18,38 +18,9 @@
       "address": "Vanha Nurmijärventie 21, Rak. 4",
       "hours": "10.30–13.30",
       "sourceUrl": "https://www.lunchhub.fi/",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Keitto",
-          "title": "Tex-mex-jauhelihakeittoa",
-          "description": "",
-          "diet": "M · G",
-          "price": "7,10 €"
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Hot dog buffa! Höyrytettyjä nakkeja (M,G) vegenakkeja (V,G) sämpylöitä (M), rapeaa sipulia (M), kurkkusalaattia (M,G) ja kastikkeita <3",
-          "description": "",
-          "diet": "",
-          "price": "10,80 €"
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Voissa paistetut rukiiset muikut (L) & valkosipuli aiolia (M, G)",
-          "description": "",
-          "diet": "",
-          "price": "10,80 €"
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Riemukas Donitsikimara",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "closed",
+      "message": "Ei lounasta tänään",
+      "items": []
     },
     {
       "name": "Fuudii",
@@ -78,51 +49,9 @@
       "items": [
         {
           "type": "Lisuke",
-          "title": "Tänään suljemme 13.30",
+          "title": "Hyvää uutta vuotta toivoo Ravintola Sapuscan väki ...",
           "description": "",
           "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Grillattua merilohta& hollandaisekastike",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kotiruoka",
-          "title": "Grillinakit & ruskeakastike ja muusi & perunasalaatti",
-          "description": "",
-          "diet": "L · G",
-          "price": ""
-        },
-        {
-          "type": "Kasvisruoka",
-          "title": "Vöner-Zuckini-munakoiso-paprikapaistos paholaisten kastieklla",
-          "description": "",
-          "diet": "L · G · Veg",
-          "price": ""
-        },
-        {
-          "type": "Lisuke",
-          "title": "Perunamuusi (L, G), keitetyt perunat (M, G) basmatiriisi",
-          "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Keitto",
-          "title": "Savukinkkuhernekeitto & sipulikuutio & sinappia",
-          "description": "",
-          "diet": "M · G",
-          "price": ""
-        },
-        {
-          "type": "Jälkiruoka",
-          "title": "Pannari, hillo & kermavaahto",
-          "description": "",
-          "diet": "L",
           "price": ""
         }
       ]
@@ -132,45 +61,9 @@
       "address": "Vetokuja 4",
       "hours": "10.30–14.00",
       "sourceUrl": "https://www.kotoravintolat.fi/kaivoksela",
-      "status": "ok",
-      "message": "",
-      "items": [
-        {
-          "type": "Lounas",
-          "title": "Pulled Pork L ranskalaisia M,G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Fish & chips KOTO:n tapaan",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Kasvispihvit M,G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Hernekeitto M,G",
-          "description": "",
-          "diet": "",
-          "price": ""
-        },
-        {
-          "type": "Lounas",
-          "title": "Päivän jälkiruoka",
-          "description": "",
-          "diet": "",
-          "price": ""
-        }
-      ]
+      "status": "error",
+      "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+      "items": []
     }
   ]
 }
