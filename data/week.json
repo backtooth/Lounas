@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T17:47:01.894Z",
+  "generatedAt": "2027-01-02T03:30:15.727Z",
   "days": {
     "2026-12-28": {
       "date": "2026-12-28",
       "weekday": "Maanantai",
       "displayDate": "28. joulukuuta 2026",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -145,15 +145,15 @@
       "date": "2026-12-29",
       "weekday": "Tiistai",
       "displayDate": "29. joulukuuta 2026",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -285,15 +285,15 @@
       "date": "2026-12-30",
       "weekday": "Keskiviikko",
       "displayDate": "30. joulukuuta 2026",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -425,15 +425,15 @@
       "date": "2026-12-31",
       "weekday": "Torstai",
       "displayDate": "31. joulukuuta 2026",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -565,15 +565,15 @@
       "date": "2027-01-01",
       "weekday": "Perjantai",
       "displayDate": "1. tammikuuta 2027",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -634,15 +634,15 @@
       "date": "2027-01-02",
       "weekday": "Lauantai",
       "displayDate": "2. tammikuuta 2027",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
@@ -695,15 +695,15 @@
       "date": "2027-01-03",
       "weekday": "Sunnuntai",
       "displayDate": "3. tammikuuta 2027",
-      "generatedAt": "2027-01-01T17:47:01.894Z",
+      "generatedAt": "2027-01-02T03:30:15.727Z",
       "restaurants": [
         {
           "name": "Dylan Vaisala",
           "address": "Vanha Nurmijärventie 21, Rak. 3",
           "hours": "10.30–13.30",
           "sourceUrl": "https://www.dylan.fi/vaisala",
-          "status": "error",
-          "message": "Päivän listaa ei saatu haettua. Tarkista ravintolan oma sivu.",
+          "status": "closed",
+          "message": "Ravintola on tänään suljettu.",
           "items": []
         },
         {
